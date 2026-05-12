@@ -1,0 +1,10 @@
+flowchart LR
+    A[Naujas žurnalas] --> B[Pildymas]
+    B --> C{Suvestinė formuota?}
+    C -- Ne --> B
+    C -- Taip --> D[Po-suvestinės redagavimo režimas]
+    D --> E{Reikia redaguoti?}
+    E -- Taip --> F[Suvestinė perskaičiuojama]
+    F --> G[Pakartotinis tvirtinimas]
+    G --> D
+    E -- Ne --> H[Ketvirtis užbaigtas]

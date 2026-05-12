@@ -1,0 +1,26 @@
+flowchart TD
+    S[Pradžia] --> A[Atidaryti 'Registruotis GII sąvade']
+    A --> B[Užpildyti ryšio duomenis]
+    B --> C[Pažymėti aktualų srautą]
+    C --> D[Nurodyti tiekimo pradžios datą]
+    D --> E[Pasirinkti gaminio tipą]
+    E --> F[Pasirinkti veiklos būdą]
+    F --> G{Prekyba LR rinkai?}
+    G -- Taip --> H[Tikslinti mažm./didm./nuot.]
+    G -- Ne --> I[Pasirinkti atsakomybės būdą]
+    H --> I
+    I --> J{Atsakomybė kolektyvinė?}
+    J -- Taip --> K[Pasirinkti licencijuotą org.]
+    K --> L[Nurodyti laikotarpį 'nuo'/'iki']
+    J -- Ne --> M[Individualiai / mokesčio mokėjimas]
+    L --> N[Išsaugoti]
+    M --> N
+    N --> O[Teikti prašymą]
+    O --> P{Validacija OK?}
+    P -- Ne --> A
+    P -- Taip --> Q[Paraiška Pateikta]
+    Q --> R[AAA peržiūri]
+    R --> T{Priimta?}
+    T -- Taip --> U[Aktyvi GIIS registracija]
+    T -- Ne --> V[Grąžinama su pastabomis]
+    V --> A

@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Nesuformuota
+    Nesuformuota --> Suformuota : Formuoti
+    Suformuota --> Patvirtinta : Tvirtinti
+    Suformuota --> Nesuformuota : Žurnalo redagavimas
+    Patvirtinta --> Anuliuota : Žurnalo redag. (po-suvestinės)
+    Anuliuota --> Suformuota : Pakartotinis formavimas
+    Patvirtinta --> [*] : Įtraukta į metinę ataskaitą

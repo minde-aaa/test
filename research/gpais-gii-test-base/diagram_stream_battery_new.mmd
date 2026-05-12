@@ -1,0 +1,9 @@
+flowchart TD
+    A[Bendroji baterijų GIIS registracija] --> B{Data ≥ 2025-08-11?}
+    B -- Ne --> C[Sistema atmeta]
+    B -- Taip --> D[Atskira baterijų srauto registracija]
+    D --> E[Kategorijos: nešiojamos/pramoninės/automob.]
+    E --> F[Kiekiai, vienetai]
+    F --> G[Atsakomybės būdas srauto lygmenyje]
+    G --> H[Aktyvi srauto registracija]
+    H --> I[Galimas žurnalo pildymas]

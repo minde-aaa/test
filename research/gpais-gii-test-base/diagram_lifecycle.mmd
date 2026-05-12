@@ -1,0 +1,19 @@
+flowchart LR
+    A[Įmonė atitinka GII kriterijus] --> B[Registracija GIIS]
+    B --> C{Paraiška priimta?}
+    C -- Taip --> D[Sąrašo pildymas]
+    C -- Ne --> B
+    D --> E[Žurnalo pildymas per ketvirtį]
+    E --> F[Ketvirčio suvestinės formavimas]
+    F --> G[Ketvirčio suvestinės tvirtinimas]
+    G --> H{Visi 4 ketv. patvirtinti?}
+    H -- Ne --> E
+    H -- Taip --> I[Metinė ataskaita - juodraštis]
+    I --> J[Metinės ataskaitos teikimas]
+    J --> K{AAA priima?}
+    K -- Ne --> L[Tikslinimas]
+    L --> J
+    K -- Taip --> M[Ataskaita priimta]
+    M --> N{Veikla tęsiama?}
+    N -- Taip --> E
+    N -- Ne --> O[Išsiregistravimas iš GIIS]

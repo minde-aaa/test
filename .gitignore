@@ -1,0 +1,6 @@
+﻿*.pdf
+*.tmp
+.DS_Store
+Thumbs.db
+GII_full_text.txt
+GII_processed.json

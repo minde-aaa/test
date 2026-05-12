@@ -1,0 +1,7120 @@
+[
+  {
+    "tc_id": "TC-0001",
+    "sub_id": "T1",
+    "process_id": "GII-2_1_1_1",
+    "process_num": "2.1.1.1",
+    "process_title": "Registracija (apmokestinami gaminiai)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Positive",
+    "title": "Sėkminga GIIS registracija su individualia atsakomybe",
+    "preconditions": [
+      "Įmonė užregistruota GPAIS",
+      "Vartotojas turi GII teises"
+    ],
+    "steps": [
+      "Atidaryti 'Registruotis GII sąvade'",
+      "Pasirinkti srautą",
+      "Užpildyti privalomus laukus",
+      "Pasirinkti 'Individualiai'",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Paraiška būsenoje 'Pateikta'",
+      "Vartotojas gauna patvirtinimą el. paštu"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 12
+  },
+  {
+    "tc_id": "TC-0002",
+    "sub_id": "T2",
+    "process_id": "GII-2_1_1_1",
+    "process_num": "2.1.1.1",
+    "process_title": "Registracija (apmokestinami gaminiai)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Positive",
+    "title": "Registracija kolektyviai su licencijuota organizacija",
+    "preconditions": [
+      "Licencijuota organizacija savo paskyroje patvirtino sutartį"
+    ],
+    "steps": [
+      "Pasirinkti srautą",
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją",
+      "Nurodyti laikotarpio pradžią (= sutarties galiojimo data)",
+      "Pateikti"
+    ],
+    "expected": [
+      "Paraiška sukurta su tikslia organizacijos sąsaja"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 12
+  },
+  {
+    "tc_id": "TC-0003",
+    "sub_id": "T3",
+    "process_id": "GII-2_1_1_1",
+    "process_num": "2.1.1.1",
+    "process_title": "Registracija (apmokestinami gaminiai)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Negative",
+    "title": "Privalomi laukai neužpildyti",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą",
+      "Palikti privalomus laukus tuščius",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Sistema rodo aiškų validacijos klaidos pranešimą",
+      "Paraiška nesukurta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 12
+  },
+  {
+    "tc_id": "TC-0004",
+    "sub_id": "T4",
+    "process_id": "GII-2_1_1_1",
+    "process_num": "2.1.1.1",
+    "process_title": "Registracija (apmokestinami gaminiai)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Negative",
+    "title": "Persidengiantys atsakomybės būdų laikotarpiai",
+    "preconditions": [
+      "Egzistuoja ankstesnis aktyvus atsakomybės įrašas"
+    ],
+    "steps": [
+      "Pridėti naują būdą su 'nuo' data ankstesnio būdo laikotarpyje"
+    ],
+    "expected": [
+      "Sistema atmeta su pranešimu apie laikotarpių persidengimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 12
+  },
+  {
+    "tc_id": "TC-0005",
+    "sub_id": "T5",
+    "process_id": "GII-2_1_1_1",
+    "process_num": "2.1.1.1",
+    "process_title": "Registracija (apmokestinami gaminiai)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Edge",
+    "title": "Fizinis asmuo — privalomas veiklą liudijantis dokumentas",
+    "preconditions": [
+      "Vartotojas — fizinis asmuo"
+    ],
+    "steps": [
+      "Pradėti registraciją",
+      "Stebėti, ar pasirodo dokumento tipo ir numerio laukai",
+      "Pasirinkti 'Verslo liudijimas'",
+      "Įrašyti numerį"
+    ],
+    "expected": [
+      "Forma reikalauja dokumento; be jo registracija negalima"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 12
+  },
+  {
+    "tc_id": "TC-0006",
+    "sub_id": "T6",
+    "process_id": "GII-2_1_1_1",
+    "process_num": "2.1.1.1",
+    "process_title": "Registracija (apmokestinami gaminiai)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Edge",
+    "title": "Datos 'nuo' lygi tiekimo rinkai datai",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Nurodyti 'Pradėta tiekti rinkai nuo' = einamoji data",
+      "Užbaigti registraciją"
+    ],
+    "expected": [
+      "Registracija priimta — taisyklės leidžia ne vėliau kaip 1 d. po pirmo tiekimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 12
+  },
+  {
+    "tc_id": "TC-0007",
+    "sub_id": "T7",
+    "process_id": "GII-2_1_1_1",
+    "process_num": "2.1.1.1",
+    "process_title": "Registracija (apmokestinami gaminiai)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Edge",
+    "title": "Licencijuotos organizacijos sąrašas tuščias",
+    "preconditions": [
+      "Organizacija dar nepatvirtino sutarties savo paskyroje"
+    ],
+    "steps": [
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją iš sąrašo"
+    ],
+    "expected": [
+      "Sąrašas tuščias arba reikiamos organizacijos nėra; sistema nukreipia susisiekti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 12
+  },
+  {
+    "tc_id": "TC-0008",
+    "sub_id": "T8",
+    "process_id": "GII-2_1_1_1",
+    "process_num": "2.1.1.1",
+    "process_title": "Registracija (apmokestinami gaminiai)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Permission",
+    "title": "Vartotojas be GII teisės",
+    "preconditions": [
+      "Vartotojui priskirtas tik 'Peržiūra' vaidmuo"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Veiksmas neprieinamas; UI mygtukai paslėpti arba sistema grąžina 'Neturite teisės'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 12
+  },
+  {
+    "tc_id": "TC-0009",
+    "sub_id": "T9",
+    "process_id": "GII-2_1_1_1",
+    "process_num": "2.1.1.1",
+    "process_title": "Registracija (apmokestinami gaminiai)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Integration",
+    "title": "Duomenys iš įmonės profilio užpildomi automatiškai",
+    "preconditions": [
+      "Įmonės GPAIS profilis užpildytas"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą"
+    ],
+    "expected": [
+      "Ryšio duomenys užpildyti pagal profilį; juos galima redaguoti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 12
+  },
+  {
+    "tc_id": "TC-0010",
+    "sub_id": "T1",
+    "process_id": "GII-2_1_1_2",
+    "process_num": "2.1.1.2",
+    "process_title": "Duomenų GIIS koregavimas (apmokestinami)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Positive",
+    "title": "Pakeisti atsakingo asmens el. paštą",
+    "preconditions": [
+      "Aktyvi registracija"
+    ],
+    "steps": [
+      "Atidaryti registraciją",
+      "Koreguoti el. paštą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Naujas el. paštas naudojamas notifikacijoms nuo to momento"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 19
+  },
+  {
+    "tc_id": "TC-0011",
+    "sub_id": "T2",
+    "process_id": "GII-2_1_1_2",
+    "process_num": "2.1.1.2",
+    "process_title": "Duomenų GIIS koregavimas (apmokestinami)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Positive",
+    "title": "Užbaigti atsakomybės būdą su 'iki' data",
+    "preconditions": [
+      "Aktyvus atsakomybės įrašas be 'iki'"
+    ],
+    "steps": [
+      "Koreguoti",
+      "Įrašyti 'iki' datą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Buvęs įrašas užbaigtas; galima sukurti naują būdą be persidengimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 19
+  },
+  {
+    "tc_id": "TC-0012",
+    "sub_id": "T3",
+    "process_id": "GII-2_1_1_2",
+    "process_num": "2.1.1.2",
+    "process_title": "Duomenų GIIS koregavimas (apmokestinami)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Negative",
+    "title": "Pakeitimas atgaline data, kuri pažeidžia istoriją",
+    "preconditions": [
+      "Egzistuoja ankstesnis laikotarpis su 'iki'"
+    ],
+    "steps": [
+      "Bandyti pakeisti 'nuo' datą į ankstesnę nei istorijos pabaiga"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja patvirtinti su perspėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 19
+  },
+  {
+    "tc_id": "TC-0013",
+    "sub_id": "T4",
+    "process_id": "GII-2_1_1_2",
+    "process_num": "2.1.1.2",
+    "process_title": "Duomenų GIIS koregavimas (apmokestinami)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Edge",
+    "title": "Koregavimas po ketvirčio suvestinės",
+    "preconditions": [
+      "Patvirtinta ketvirčio suvestinė už ankstesnį ketvirtį"
+    ],
+    "steps": [
+      "Atlikti koregavimą, paveikiantį to ketvirčio duomenis"
+    ],
+    "expected": [
+      "Sistema perspėja, kad gali reikėti perskaičiuoti suvestinę / tikslinti metinę ataskaitą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 19
+  },
+  {
+    "tc_id": "TC-0014",
+    "sub_id": "T1",
+    "process_id": "GII-2_1_1_3",
+    "process_num": "2.1.1.3",
+    "process_title": "Registracijos duomenų peržiūra (apmokestinami)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Positive",
+    "title": "Peržiūrėti aktyvią ir istorinę registracijas",
+    "preconditions": [
+      "Yra bent vienas istorinis ir vienas aktyvus įrašas"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Matomi visi įrašai su 'nuo'/'iki' datomis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 23
+  },
+  {
+    "tc_id": "TC-0015",
+    "sub_id": "T2",
+    "process_id": "GII-2_1_1_3",
+    "process_num": "2.1.1.3",
+    "process_title": "Registracijos duomenų peržiūra (apmokestinami)",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Permission",
+    "title": "Trečiosios šalies prieiga",
+    "preconditions": [
+      "Vartotojas — kitos įmonės GII"
+    ],
+    "steps": [
+      "Bandyti pasiekti svetimą registraciją"
+    ],
+    "expected": [
+      "Prieiga uždrausta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 23
+  },
+  {
+    "tc_id": "TC-0016",
+    "sub_id": "T1",
+    "process_id": "GII-2_1_2",
+    "process_num": "2.1.2",
+    "process_title": "Apmokestinamųjų gaminių sąrašas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Positive",
+    "title": "Atidaryti tuščią sąrašą po pirmos registracijos",
+    "preconditions": [
+      "Naujai užregistruotas srautas"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "Sąrašas tuščias; rodomas pranešimas 'įrašų nėra'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 24
+  },
+  {
+    "tc_id": "TC-0017",
+    "sub_id": "T2",
+    "process_id": "GII-2_1_2",
+    "process_num": "2.1.2",
+    "process_title": "Apmokestinamųjų gaminių sąrašas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Positive",
+    "title": "Filtravimas pagal tipą ir datą",
+    "preconditions": [
+      "Sąraše ≥ 10 įrašų skirtingais tipais"
+    ],
+    "steps": [
+      "Pritaikyti filtrą 'tipas = Padangos', 'data nuo'"
+    ],
+    "expected": [
+      "Rodomi tik filtrą atitinkantys įrašai"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 24
+  },
+  {
+    "tc_id": "TC-0018",
+    "sub_id": "T3",
+    "process_id": "GII-2_1_2",
+    "process_num": "2.1.2",
+    "process_title": "Apmokestinamųjų gaminių sąrašas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Edge",
+    "title": "Sąrašas su negaliojančiais klasifikatoriaus tipais",
+    "preconditions": [
+      "Sąraše yra įrašas su tipu, kurio galiojimo data pasibaigusi"
+    ],
+    "steps": [
+      "Atidaryti sąrašą"
+    ],
+    "expected": [
+      "Įrašas matomas su žyma 'tipas negalioja' arba spalviniu žymėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 24
+  },
+  {
+    "tc_id": "TC-0019",
+    "sub_id": "T1",
+    "process_id": "GII-2_1_3",
+    "process_num": "2.1.3",
+    "process_title": "Apmokestinamųjų gaminių sąrašo pildymas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Positive",
+    "title": "Pridėti naują gaminį su pilnais duomenimis",
+    "preconditions": [
+      "Aktyvi srauto registracija",
+      "Aktualus tipas užregistruotas GIIS"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'",
+      "'Pridėti'",
+      "Užpildyti laukus",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas pasirodo sąraše su unikaliu ID"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 25
+  },
+  {
+    "tc_id": "TC-0020",
+    "sub_id": "T2",
+    "process_id": "GII-2_1_3",
+    "process_num": "2.1.3",
+    "process_title": "Apmokestinamųjų gaminių sąrašo pildymas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Positive",
+    "title": "Pakuotės pridėjimas su pirminė/antrinė/tretinė struktūra",
+    "preconditions": [
+      "Aktyvi pakuočių registracija"
+    ],
+    "steps": [
+      "Pridėti prekinį vienetą",
+      "Apibūdinti pakuočių struktūrą"
+    ],
+    "expected": [
+      "Pakuotė įrašoma su visomis sluoksnio dalimis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 25
+  },
+  {
+    "tc_id": "TC-0021",
+    "sub_id": "T3",
+    "process_id": "GII-2_1_3",
+    "process_num": "2.1.3",
+    "process_title": "Apmokestinamųjų gaminių sąrašo pildymas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Negative",
+    "title": "Bandymas pridėti įrašą be aktyvios srauto registracijos",
+    "preconditions": [
+      "Nėra GIIS registracijos srautui"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "'Pridėti' mygtukas neaktyvus arba grąžinama klaida"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 25
+  },
+  {
+    "tc_id": "TC-0022",
+    "sub_id": "T4",
+    "process_id": "GII-2_1_3",
+    "process_num": "2.1.3",
+    "process_title": "Apmokestinamųjų gaminių sąrašo pildymas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Negative",
+    "title": "Neigiamas svoris / kiekis",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pridėti įrašą su svoriu = -1"
+    ],
+    "expected": [
+      "Validacija atmeta su pranešimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 25
+  },
+  {
+    "tc_id": "TC-0023",
+    "sub_id": "T5",
+    "process_id": "GII-2_1_3",
+    "process_num": "2.1.3",
+    "process_title": "Apmokestinamųjų gaminių sąrašo pildymas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Edge",
+    "title": "Sudėties procentai sumuoja ne į 100%",
+    "preconditions": [
+      "Pakuotės įrašas su sudėtimi"
+    ],
+    "steps": [
+      "Įrašyti sluoksnių procentus, sumuojančius į 99% arba 101%"
+    ],
+    "expected": [
+      "Sistema atmeta arba įspėja apie neatitikimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 25
+  },
+  {
+    "tc_id": "TC-0024",
+    "sub_id": "T6",
+    "process_id": "GII-2_1_3",
+    "process_num": "2.1.3",
+    "process_title": "Apmokestinamųjų gaminių sąrašo pildymas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Integration",
+    "title": "XLSX importas pagal šabloną",
+    "preconditions": [
+      "Tinkamas XLSX šablonas"
+    ],
+    "steps": [
+      "Importuoti failą"
+    ],
+    "expected": [
+      "Įrašai sukurti; klaidos surašytos klaidos ataskaitoje"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 25
+  },
+  {
+    "tc_id": "TC-0025",
+    "sub_id": "T1",
+    "process_id": "GII-2_1_4",
+    "process_num": "2.1.4",
+    "process_title": "Apmokestinamųjų gaminių sąrašo koregavimas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Positive",
+    "title": "Atnaujinti gaminio svorį",
+    "preconditions": [
+      "Įrašas egzistuoja, nenaudojamas žurnale paskutinę savaitę"
+    ],
+    "steps": [
+      "Atidaryti įrašą",
+      "Pakeisti svorį",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Sukuriama nauja įrašo versija; istorija išlieka"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 28
+  },
+  {
+    "tc_id": "TC-0026",
+    "sub_id": "T2",
+    "process_id": "GII-2_1_4",
+    "process_num": "2.1.4",
+    "process_title": "Apmokestinamųjų gaminių sąrašo koregavimas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Edge",
+    "title": "Atnaujinimas, kai įrašas naudojamas žurnale",
+    "preconditions": [
+      "Įrašas naudojamas žurnale po paskutinio koregavimo"
+    ],
+    "steps": [
+      "Bandyti atnaujinti su data, ankstesne už paskutinį žurnalo įrašą"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja žurnalo įrašų atnaujinimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 28
+  },
+  {
+    "tc_id": "TC-0027",
+    "sub_id": "T3",
+    "process_id": "GII-2_1_4",
+    "process_num": "2.1.4",
+    "process_title": "Apmokestinamųjų gaminių sąrašo koregavimas",
+    "srautas": "AG",
+    "srautas_name": "Apmokestinamieji gaminiai (be baterijų)",
+    "type": "Edge",
+    "title": "Pakuotės informacijos atnaujinimas (3.2.5 — speciali operacija)",
+    "preconditions": [
+      "Pakuotės prekinis vienetas"
+    ],
+    "steps": [
+      "Atlikti 'Informacijos atnaujinimą' (ne 'Koregavimą')"
+    ],
+    "expected": [
+      "Įrašoma nauja pakuotės informacija nuo nurodytos datos, nepažeidžiant istorijos"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 28
+  },
+  {
+    "tc_id": "TC-0028",
+    "sub_id": "T1",
+    "process_id": "GII-2_2_1_1",
+    "process_num": "2.2.1.1",
+    "process_title": "Registracija (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Sėkminga GIIS registracija su individualia atsakomybe",
+    "preconditions": [
+      "Įmonė užregistruota GPAIS",
+      "Vartotojas turi GII teises"
+    ],
+    "steps": [
+      "Atidaryti 'Registruotis GII sąvade'",
+      "Pasirinkti srautą",
+      "Užpildyti privalomus laukus",
+      "Pasirinkti 'Individualiai'",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Paraiška būsenoje 'Pateikta'",
+      "Vartotojas gauna patvirtinimą el. paštu"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 32
+  },
+  {
+    "tc_id": "TC-0029",
+    "sub_id": "T2",
+    "process_id": "GII-2_2_1_1",
+    "process_num": "2.2.1.1",
+    "process_title": "Registracija (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Registracija kolektyviai su licencijuota organizacija",
+    "preconditions": [
+      "Licencijuota organizacija savo paskyroje patvirtino sutartį"
+    ],
+    "steps": [
+      "Pasirinkti srautą",
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją",
+      "Nurodyti laikotarpio pradžią (= sutarties galiojimo data)",
+      "Pateikti"
+    ],
+    "expected": [
+      "Paraiška sukurta su tikslia organizacijos sąsaja"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 32
+  },
+  {
+    "tc_id": "TC-0030",
+    "sub_id": "T3",
+    "process_id": "GII-2_2_1_1",
+    "process_num": "2.2.1.1",
+    "process_title": "Registracija (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Negative",
+    "title": "Privalomi laukai neužpildyti",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą",
+      "Palikti privalomus laukus tuščius",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Sistema rodo aiškų validacijos klaidos pranešimą",
+      "Paraiška nesukurta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 32
+  },
+  {
+    "tc_id": "TC-0031",
+    "sub_id": "T4",
+    "process_id": "GII-2_2_1_1",
+    "process_num": "2.2.1.1",
+    "process_title": "Registracija (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Negative",
+    "title": "Persidengiantys atsakomybės būdų laikotarpiai",
+    "preconditions": [
+      "Egzistuoja ankstesnis aktyvus atsakomybės įrašas"
+    ],
+    "steps": [
+      "Pridėti naują būdą su 'nuo' data ankstesnio būdo laikotarpyje"
+    ],
+    "expected": [
+      "Sistema atmeta su pranešimu apie laikotarpių persidengimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 32
+  },
+  {
+    "tc_id": "TC-0032",
+    "sub_id": "T5",
+    "process_id": "GII-2_2_1_1",
+    "process_num": "2.2.1.1",
+    "process_title": "Registracija (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Edge",
+    "title": "Fizinis asmuo — privalomas veiklą liudijantis dokumentas",
+    "preconditions": [
+      "Vartotojas — fizinis asmuo"
+    ],
+    "steps": [
+      "Pradėti registraciją",
+      "Stebėti, ar pasirodo dokumento tipo ir numerio laukai",
+      "Pasirinkti 'Verslo liudijimas'",
+      "Įrašyti numerį"
+    ],
+    "expected": [
+      "Forma reikalauja dokumento; be jo registracija negalima"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 32
+  },
+  {
+    "tc_id": "TC-0033",
+    "sub_id": "T6",
+    "process_id": "GII-2_2_1_1",
+    "process_num": "2.2.1.1",
+    "process_title": "Registracija (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Edge",
+    "title": "Datos 'nuo' lygi tiekimo rinkai datai",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Nurodyti 'Pradėta tiekti rinkai nuo' = einamoji data",
+      "Užbaigti registraciją"
+    ],
+    "expected": [
+      "Registracija priimta — taisyklės leidžia ne vėliau kaip 1 d. po pirmo tiekimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 32
+  },
+  {
+    "tc_id": "TC-0034",
+    "sub_id": "T7",
+    "process_id": "GII-2_2_1_1",
+    "process_num": "2.2.1.1",
+    "process_title": "Registracija (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Edge",
+    "title": "Licencijuotos organizacijos sąrašas tuščias",
+    "preconditions": [
+      "Organizacija dar nepatvirtino sutarties savo paskyroje"
+    ],
+    "steps": [
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją iš sąrašo"
+    ],
+    "expected": [
+      "Sąrašas tuščias arba reikiamos organizacijos nėra; sistema nukreipia susisiekti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 32
+  },
+  {
+    "tc_id": "TC-0035",
+    "sub_id": "T8",
+    "process_id": "GII-2_2_1_1",
+    "process_num": "2.2.1.1",
+    "process_title": "Registracija (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Permission",
+    "title": "Vartotojas be GII teisės",
+    "preconditions": [
+      "Vartotojui priskirtas tik 'Peržiūra' vaidmuo"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Veiksmas neprieinamas; UI mygtukai paslėpti arba sistema grąžina 'Neturite teisės'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 32
+  },
+  {
+    "tc_id": "TC-0036",
+    "sub_id": "T9",
+    "process_id": "GII-2_2_1_1",
+    "process_num": "2.2.1.1",
+    "process_title": "Registracija (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Integration",
+    "title": "Duomenys iš įmonės profilio užpildomi automatiškai",
+    "preconditions": [
+      "Įmonės GPAIS profilis užpildytas"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą"
+    ],
+    "expected": [
+      "Ryšio duomenys užpildyti pagal profilį; juos galima redaguoti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 32
+  },
+  {
+    "tc_id": "TC-0037",
+    "sub_id": "T1",
+    "process_id": "GII-2_2_1_2",
+    "process_num": "2.2.1.2",
+    "process_title": "Duomenų GIIS koregavimas (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Pakeisti atsakingo asmens el. paštą",
+    "preconditions": [
+      "Aktyvi registracija"
+    ],
+    "steps": [
+      "Atidaryti registraciją",
+      "Koreguoti el. paštą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Naujas el. paštas naudojamas notifikacijoms nuo to momento"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 38
+  },
+  {
+    "tc_id": "TC-0038",
+    "sub_id": "T2",
+    "process_id": "GII-2_2_1_2",
+    "process_num": "2.2.1.2",
+    "process_title": "Duomenų GIIS koregavimas (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Užbaigti atsakomybės būdą su 'iki' data",
+    "preconditions": [
+      "Aktyvus atsakomybės įrašas be 'iki'"
+    ],
+    "steps": [
+      "Koreguoti",
+      "Įrašyti 'iki' datą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Buvęs įrašas užbaigtas; galima sukurti naują būdą be persidengimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 38
+  },
+  {
+    "tc_id": "TC-0039",
+    "sub_id": "T3",
+    "process_id": "GII-2_2_1_2",
+    "process_num": "2.2.1.2",
+    "process_title": "Duomenų GIIS koregavimas (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Negative",
+    "title": "Pakeitimas atgaline data, kuri pažeidžia istoriją",
+    "preconditions": [
+      "Egzistuoja ankstesnis laikotarpis su 'iki'"
+    ],
+    "steps": [
+      "Bandyti pakeisti 'nuo' datą į ankstesnę nei istorijos pabaiga"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja patvirtinti su perspėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 38
+  },
+  {
+    "tc_id": "TC-0040",
+    "sub_id": "T4",
+    "process_id": "GII-2_2_1_2",
+    "process_num": "2.2.1.2",
+    "process_title": "Duomenų GIIS koregavimas (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Edge",
+    "title": "Koregavimas po ketvirčio suvestinės",
+    "preconditions": [
+      "Patvirtinta ketvirčio suvestinė už ankstesnį ketvirtį"
+    ],
+    "steps": [
+      "Atlikti koregavimą, paveikiantį to ketvirčio duomenis"
+    ],
+    "expected": [
+      "Sistema perspėja, kad gali reikėti perskaičiuoti suvestinę / tikslinti metinę ataskaitą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 38
+  },
+  {
+    "tc_id": "TC-0041",
+    "sub_id": "T1",
+    "process_id": "GII-2_2_1_3",
+    "process_num": "2.2.1.3",
+    "process_title": "Registracijos peržiūra (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Peržiūrėti aktyvią ir istorinę registracijas",
+    "preconditions": [
+      "Yra bent vienas istorinis ir vienas aktyvus įrašas"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Matomi visi įrašai su 'nuo'/'iki' datomis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 42
+  },
+  {
+    "tc_id": "TC-0042",
+    "sub_id": "T2",
+    "process_id": "GII-2_2_1_3",
+    "process_num": "2.2.1.3",
+    "process_title": "Registracijos peržiūra (baterijos)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Permission",
+    "title": "Trečiosios šalies prieiga",
+    "preconditions": [
+      "Vartotojas — kitos įmonės GII"
+    ],
+    "steps": [
+      "Bandyti pasiekti svetimą registraciją"
+    ],
+    "expected": [
+      "Prieiga uždrausta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 42
+  },
+  {
+    "tc_id": "TC-0043",
+    "sub_id": "T1",
+    "process_id": "GII-2_2_2",
+    "process_num": "2.2.2",
+    "process_title": "Baterijų ir akumuliatorių sąrašas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Atidaryti tuščią sąrašą po pirmos registracijos",
+    "preconditions": [
+      "Naujai užregistruotas srautas"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "Sąrašas tuščias; rodomas pranešimas 'įrašų nėra'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 44
+  },
+  {
+    "tc_id": "TC-0044",
+    "sub_id": "T2",
+    "process_id": "GII-2_2_2",
+    "process_num": "2.2.2",
+    "process_title": "Baterijų ir akumuliatorių sąrašas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Filtravimas pagal tipą ir datą",
+    "preconditions": [
+      "Sąraše ≥ 10 įrašų skirtingais tipais"
+    ],
+    "steps": [
+      "Pritaikyti filtrą 'tipas = Padangos', 'data nuo'"
+    ],
+    "expected": [
+      "Rodomi tik filtrą atitinkantys įrašai"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 44
+  },
+  {
+    "tc_id": "TC-0045",
+    "sub_id": "T3",
+    "process_id": "GII-2_2_2",
+    "process_num": "2.2.2",
+    "process_title": "Baterijų ir akumuliatorių sąrašas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Edge",
+    "title": "Sąrašas su negaliojančiais klasifikatoriaus tipais",
+    "preconditions": [
+      "Sąraše yra įrašas su tipu, kurio galiojimo data pasibaigusi"
+    ],
+    "steps": [
+      "Atidaryti sąrašą"
+    ],
+    "expected": [
+      "Įrašas matomas su žyma 'tipas negalioja' arba spalviniu žymėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 44
+  },
+  {
+    "tc_id": "TC-0046",
+    "sub_id": "T1",
+    "process_id": "GII-2_2_3",
+    "process_num": "2.2.3",
+    "process_title": "Baterijų ar akumuliatorių sąrašo pildymas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Pridėti naują gaminį su pilnais duomenimis",
+    "preconditions": [
+      "Aktyvi srauto registracija",
+      "Aktualus tipas užregistruotas GIIS"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'",
+      "'Pridėti'",
+      "Užpildyti laukus",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas pasirodo sąraše su unikaliu ID"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 45
+  },
+  {
+    "tc_id": "TC-0047",
+    "sub_id": "T2",
+    "process_id": "GII-2_2_3",
+    "process_num": "2.2.3",
+    "process_title": "Baterijų ar akumuliatorių sąrašo pildymas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Pakuotės pridėjimas su pirminė/antrinė/tretinė struktūra",
+    "preconditions": [
+      "Aktyvi pakuočių registracija"
+    ],
+    "steps": [
+      "Pridėti prekinį vienetą",
+      "Apibūdinti pakuočių struktūrą"
+    ],
+    "expected": [
+      "Pakuotė įrašoma su visomis sluoksnio dalimis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 45
+  },
+  {
+    "tc_id": "TC-0048",
+    "sub_id": "T3",
+    "process_id": "GII-2_2_3",
+    "process_num": "2.2.3",
+    "process_title": "Baterijų ar akumuliatorių sąrašo pildymas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Negative",
+    "title": "Bandymas pridėti įrašą be aktyvios srauto registracijos",
+    "preconditions": [
+      "Nėra GIIS registracijos srautui"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "'Pridėti' mygtukas neaktyvus arba grąžinama klaida"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 45
+  },
+  {
+    "tc_id": "TC-0049",
+    "sub_id": "T4",
+    "process_id": "GII-2_2_3",
+    "process_num": "2.2.3",
+    "process_title": "Baterijų ar akumuliatorių sąrašo pildymas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Negative",
+    "title": "Neigiamas svoris / kiekis",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pridėti įrašą su svoriu = -1"
+    ],
+    "expected": [
+      "Validacija atmeta su pranešimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 45
+  },
+  {
+    "tc_id": "TC-0050",
+    "sub_id": "T5",
+    "process_id": "GII-2_2_3",
+    "process_num": "2.2.3",
+    "process_title": "Baterijų ar akumuliatorių sąrašo pildymas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Edge",
+    "title": "Sudėties procentai sumuoja ne į 100%",
+    "preconditions": [
+      "Pakuotės įrašas su sudėtimi"
+    ],
+    "steps": [
+      "Įrašyti sluoksnių procentus, sumuojančius į 99% arba 101%"
+    ],
+    "expected": [
+      "Sistema atmeta arba įspėja apie neatitikimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 45
+  },
+  {
+    "tc_id": "TC-0051",
+    "sub_id": "T6",
+    "process_id": "GII-2_2_3",
+    "process_num": "2.2.3",
+    "process_title": "Baterijų ar akumuliatorių sąrašo pildymas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Integration",
+    "title": "XLSX importas pagal šabloną",
+    "preconditions": [
+      "Tinkamas XLSX šablonas"
+    ],
+    "steps": [
+      "Importuoti failą"
+    ],
+    "expected": [
+      "Įrašai sukurti; klaidos surašytos klaidos ataskaitoje"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 45
+  },
+  {
+    "tc_id": "TC-0052",
+    "sub_id": "T1",
+    "process_id": "GII-2_2_4",
+    "process_num": "2.2.4",
+    "process_title": "Baterijų ir akumuliatorių sąrašo koregavimas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Atnaujinti gaminio svorį",
+    "preconditions": [
+      "Įrašas egzistuoja, nenaudojamas žurnale paskutinę savaitę"
+    ],
+    "steps": [
+      "Atidaryti įrašą",
+      "Pakeisti svorį",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Sukuriama nauja įrašo versija; istorija išlieka"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 47
+  },
+  {
+    "tc_id": "TC-0053",
+    "sub_id": "T2",
+    "process_id": "GII-2_2_4",
+    "process_num": "2.2.4",
+    "process_title": "Baterijų ir akumuliatorių sąrašo koregavimas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Edge",
+    "title": "Atnaujinimas, kai įrašas naudojamas žurnale",
+    "preconditions": [
+      "Įrašas naudojamas žurnale po paskutinio koregavimo"
+    ],
+    "steps": [
+      "Bandyti atnaujinti su data, ankstesne už paskutinį žurnalo įrašą"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja žurnalo įrašų atnaujinimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 47
+  },
+  {
+    "tc_id": "TC-0054",
+    "sub_id": "T3",
+    "process_id": "GII-2_2_4",
+    "process_num": "2.2.4",
+    "process_title": "Baterijų ir akumuliatorių sąrašo koregavimas",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Edge",
+    "title": "Pakuotės informacijos atnaujinimas (3.2.5 — speciali operacija)",
+    "preconditions": [
+      "Pakuotės prekinis vienetas"
+    ],
+    "steps": [
+      "Atlikti 'Informacijos atnaujinimą' (ne 'Koregavimą')"
+    ],
+    "expected": [
+      "Įrašoma nauja pakuotės informacija nuo nurodytos datos, nepažeidžiant istorijos"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 47
+  },
+  {
+    "tc_id": "TC-0055",
+    "sub_id": "T1",
+    "process_id": "GII-2_2_5",
+    "process_num": "2.2.5",
+    "process_title": "Baterijų srauto registracija GPAIS (nuo 2025-08-11)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Baterijų srauto registracija nuo 2025-08-11",
+    "preconditions": [
+      "Bendroji baterijų GIIS registracija atlikta"
+    ],
+    "steps": [
+      "Atidaryti 'Baterijų srauto registracija'",
+      "Pradžios data = 2025-08-11",
+      "Užpildyti kategorijas ir kiekius",
+      "Pateikti"
+    ],
+    "expected": [
+      "Srauto registracija aktyvi; galima pildyti žurnalą"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 49
+  },
+  {
+    "tc_id": "TC-0056",
+    "sub_id": "T2",
+    "process_id": "GII-2_2_5",
+    "process_num": "2.2.5",
+    "process_title": "Baterijų srauto registracija GPAIS (nuo 2025-08-11)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Negative",
+    "title": "Pradžios data ankstesnė nei 2025-08-11 (baterijų atveju)",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Nurodyti datą 2025-08-10",
+      "Pateikti"
+    ],
+    "expected": [
+      "Sistema atmeta; pradžios data validuojama"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 49
+  },
+  {
+    "tc_id": "TC-0057",
+    "sub_id": "T3",
+    "process_id": "GII-2_2_5",
+    "process_num": "2.2.5",
+    "process_title": "Baterijų srauto registracija GPAIS (nuo 2025-08-11)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Edge",
+    "title": "Drėgnųjų servetėlių srautas su mišriu plastiko ir bio turiniu",
+    "preconditions": [
+      "Bendroji servetėlių registracija atlikta"
+    ],
+    "steps": [
+      "Užregistruoti srautą su tinkama kategorija"
+    ],
+    "expected": [
+      "Tinkamai pažymimas SUP direktyvos taikymas"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 49
+  },
+  {
+    "tc_id": "TC-0058",
+    "sub_id": "T1",
+    "process_id": "GII-2_2_6",
+    "process_num": "2.2.6",
+    "process_title": "Duomenų GIIS koregavimas (baterijų srautas)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Pakeisti atsakingo asmens el. paštą",
+    "preconditions": [
+      "Aktyvi registracija"
+    ],
+    "steps": [
+      "Atidaryti registraciją",
+      "Koreguoti el. paštą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Naujas el. paštas naudojamas notifikacijoms nuo to momento"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 54
+  },
+  {
+    "tc_id": "TC-0059",
+    "sub_id": "T2",
+    "process_id": "GII-2_2_6",
+    "process_num": "2.2.6",
+    "process_title": "Duomenų GIIS koregavimas (baterijų srautas)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Positive",
+    "title": "Užbaigti atsakomybės būdą su 'iki' data",
+    "preconditions": [
+      "Aktyvus atsakomybės įrašas be 'iki'"
+    ],
+    "steps": [
+      "Koreguoti",
+      "Įrašyti 'iki' datą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Buvęs įrašas užbaigtas; galima sukurti naują būdą be persidengimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 54
+  },
+  {
+    "tc_id": "TC-0060",
+    "sub_id": "T3",
+    "process_id": "GII-2_2_6",
+    "process_num": "2.2.6",
+    "process_title": "Duomenų GIIS koregavimas (baterijų srautas)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Negative",
+    "title": "Pakeitimas atgaline data, kuri pažeidžia istoriją",
+    "preconditions": [
+      "Egzistuoja ankstesnis laikotarpis su 'iki'"
+    ],
+    "steps": [
+      "Bandyti pakeisti 'nuo' datą į ankstesnę nei istorijos pabaiga"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja patvirtinti su perspėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 54
+  },
+  {
+    "tc_id": "TC-0061",
+    "sub_id": "T4",
+    "process_id": "GII-2_2_6",
+    "process_num": "2.2.6",
+    "process_title": "Duomenų GIIS koregavimas (baterijų srautas)",
+    "srautas": "BA",
+    "srautas_name": "Baterijos ir akumuliatoriai",
+    "type": "Edge",
+    "title": "Koregavimas po ketvirčio suvestinės",
+    "preconditions": [
+      "Patvirtinta ketvirčio suvestinė už ankstesnį ketvirtį"
+    ],
+    "steps": [
+      "Atlikti koregavimą, paveikiantį to ketvirčio duomenis"
+    ],
+    "expected": [
+      "Sistema perspėja, kad gali reikėti perskaičiuoti suvestinę / tikslinti metinę ataskaitą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 54
+  },
+  {
+    "tc_id": "TC-0062",
+    "sub_id": "T1",
+    "process_id": "GII-2_3_1_1",
+    "process_num": "2.3.1.1",
+    "process_title": "Registracija (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Positive",
+    "title": "Sėkminga GIIS registracija su individualia atsakomybe",
+    "preconditions": [
+      "Įmonė užregistruota GPAIS",
+      "Vartotojas turi GII teises"
+    ],
+    "steps": [
+      "Atidaryti 'Registruotis GII sąvade'",
+      "Pasirinkti srautą",
+      "Užpildyti privalomus laukus",
+      "Pasirinkti 'Individualiai'",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Paraiška būsenoje 'Pateikta'",
+      "Vartotojas gauna patvirtinimą el. paštu"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 61
+  },
+  {
+    "tc_id": "TC-0063",
+    "sub_id": "T2",
+    "process_id": "GII-2_3_1_1",
+    "process_num": "2.3.1.1",
+    "process_title": "Registracija (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Positive",
+    "title": "Registracija kolektyviai su licencijuota organizacija",
+    "preconditions": [
+      "Licencijuota organizacija savo paskyroje patvirtino sutartį"
+    ],
+    "steps": [
+      "Pasirinkti srautą",
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją",
+      "Nurodyti laikotarpio pradžią (= sutarties galiojimo data)",
+      "Pateikti"
+    ],
+    "expected": [
+      "Paraiška sukurta su tikslia organizacijos sąsaja"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 61
+  },
+  {
+    "tc_id": "TC-0064",
+    "sub_id": "T3",
+    "process_id": "GII-2_3_1_1",
+    "process_num": "2.3.1.1",
+    "process_title": "Registracija (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Negative",
+    "title": "Privalomi laukai neužpildyti",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą",
+      "Palikti privalomus laukus tuščius",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Sistema rodo aiškų validacijos klaidos pranešimą",
+      "Paraiška nesukurta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 61
+  },
+  {
+    "tc_id": "TC-0065",
+    "sub_id": "T4",
+    "process_id": "GII-2_3_1_1",
+    "process_num": "2.3.1.1",
+    "process_title": "Registracija (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Negative",
+    "title": "Persidengiantys atsakomybės būdų laikotarpiai",
+    "preconditions": [
+      "Egzistuoja ankstesnis aktyvus atsakomybės įrašas"
+    ],
+    "steps": [
+      "Pridėti naują būdą su 'nuo' data ankstesnio būdo laikotarpyje"
+    ],
+    "expected": [
+      "Sistema atmeta su pranešimu apie laikotarpių persidengimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 61
+  },
+  {
+    "tc_id": "TC-0066",
+    "sub_id": "T5",
+    "process_id": "GII-2_3_1_1",
+    "process_num": "2.3.1.1",
+    "process_title": "Registracija (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Edge",
+    "title": "Fizinis asmuo — privalomas veiklą liudijantis dokumentas",
+    "preconditions": [
+      "Vartotojas — fizinis asmuo"
+    ],
+    "steps": [
+      "Pradėti registraciją",
+      "Stebėti, ar pasirodo dokumento tipo ir numerio laukai",
+      "Pasirinkti 'Verslo liudijimas'",
+      "Įrašyti numerį"
+    ],
+    "expected": [
+      "Forma reikalauja dokumento; be jo registracija negalima"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 61
+  },
+  {
+    "tc_id": "TC-0067",
+    "sub_id": "T6",
+    "process_id": "GII-2_3_1_1",
+    "process_num": "2.3.1.1",
+    "process_title": "Registracija (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Edge",
+    "title": "Datos 'nuo' lygi tiekimo rinkai datai",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Nurodyti 'Pradėta tiekti rinkai nuo' = einamoji data",
+      "Užbaigti registraciją"
+    ],
+    "expected": [
+      "Registracija priimta — taisyklės leidžia ne vėliau kaip 1 d. po pirmo tiekimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 61
+  },
+  {
+    "tc_id": "TC-0068",
+    "sub_id": "T7",
+    "process_id": "GII-2_3_1_1",
+    "process_num": "2.3.1.1",
+    "process_title": "Registracija (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Edge",
+    "title": "Licencijuotos organizacijos sąrašas tuščias",
+    "preconditions": [
+      "Organizacija dar nepatvirtino sutarties savo paskyroje"
+    ],
+    "steps": [
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją iš sąrašo"
+    ],
+    "expected": [
+      "Sąrašas tuščias arba reikiamos organizacijos nėra; sistema nukreipia susisiekti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 61
+  },
+  {
+    "tc_id": "TC-0069",
+    "sub_id": "T8",
+    "process_id": "GII-2_3_1_1",
+    "process_num": "2.3.1.1",
+    "process_title": "Registracija (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Permission",
+    "title": "Vartotojas be GII teisės",
+    "preconditions": [
+      "Vartotojui priskirtas tik 'Peržiūra' vaidmuo"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Veiksmas neprieinamas; UI mygtukai paslėpti arba sistema grąžina 'Neturite teisės'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 61
+  },
+  {
+    "tc_id": "TC-0070",
+    "sub_id": "T9",
+    "process_id": "GII-2_3_1_1",
+    "process_num": "2.3.1.1",
+    "process_title": "Registracija (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Integration",
+    "title": "Duomenys iš įmonės profilio užpildomi automatiškai",
+    "preconditions": [
+      "Įmonės GPAIS profilis užpildytas"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą"
+    ],
+    "expected": [
+      "Ryšio duomenys užpildyti pagal profilį; juos galima redaguoti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 61
+  },
+  {
+    "tc_id": "TC-0071",
+    "sub_id": "T1",
+    "process_id": "GII-2_3_1_2",
+    "process_num": "2.3.1.2",
+    "process_title": "Duomenų GIIS koregavimas (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Positive",
+    "title": "Pakeisti atsakingo asmens el. paštą",
+    "preconditions": [
+      "Aktyvi registracija"
+    ],
+    "steps": [
+      "Atidaryti registraciją",
+      "Koreguoti el. paštą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Naujas el. paštas naudojamas notifikacijoms nuo to momento"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 68
+  },
+  {
+    "tc_id": "TC-0072",
+    "sub_id": "T2",
+    "process_id": "GII-2_3_1_2",
+    "process_num": "2.3.1.2",
+    "process_title": "Duomenų GIIS koregavimas (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Positive",
+    "title": "Užbaigti atsakomybės būdą su 'iki' data",
+    "preconditions": [
+      "Aktyvus atsakomybės įrašas be 'iki'"
+    ],
+    "steps": [
+      "Koreguoti",
+      "Įrašyti 'iki' datą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Buvęs įrašas užbaigtas; galima sukurti naują būdą be persidengimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 68
+  },
+  {
+    "tc_id": "TC-0073",
+    "sub_id": "T3",
+    "process_id": "GII-2_3_1_2",
+    "process_num": "2.3.1.2",
+    "process_title": "Duomenų GIIS koregavimas (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Negative",
+    "title": "Pakeitimas atgaline data, kuri pažeidžia istoriją",
+    "preconditions": [
+      "Egzistuoja ankstesnis laikotarpis su 'iki'"
+    ],
+    "steps": [
+      "Bandyti pakeisti 'nuo' datą į ankstesnę nei istorijos pabaiga"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja patvirtinti su perspėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 68
+  },
+  {
+    "tc_id": "TC-0074",
+    "sub_id": "T4",
+    "process_id": "GII-2_3_1_2",
+    "process_num": "2.3.1.2",
+    "process_title": "Duomenų GIIS koregavimas (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Edge",
+    "title": "Koregavimas po ketvirčio suvestinės",
+    "preconditions": [
+      "Patvirtinta ketvirčio suvestinė už ankstesnį ketvirtį"
+    ],
+    "steps": [
+      "Atlikti koregavimą, paveikiantį to ketvirčio duomenis"
+    ],
+    "expected": [
+      "Sistema perspėja, kad gali reikėti perskaičiuoti suvestinę / tikslinti metinę ataskaitą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 68
+  },
+  {
+    "tc_id": "TC-0075",
+    "sub_id": "T1",
+    "process_id": "GII-2_3_1_3",
+    "process_num": "2.3.1.3",
+    "process_title": "Registracijos peržiūra (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Positive",
+    "title": "Peržiūrėti aktyvią ir istorinę registracijas",
+    "preconditions": [
+      "Yra bent vienas istorinis ir vienas aktyvus įrašas"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Matomi visi įrašai su 'nuo'/'iki' datomis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 72
+  },
+  {
+    "tc_id": "TC-0076",
+    "sub_id": "T2",
+    "process_id": "GII-2_3_1_3",
+    "process_num": "2.3.1.3",
+    "process_title": "Registracijos peržiūra (EEĮ)",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Permission",
+    "title": "Trečiosios šalies prieiga",
+    "preconditions": [
+      "Vartotojas — kitos įmonės GII"
+    ],
+    "steps": [
+      "Bandyti pasiekti svetimą registraciją"
+    ],
+    "expected": [
+      "Prieiga uždrausta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 72
+  },
+  {
+    "tc_id": "TC-0077",
+    "sub_id": "T1",
+    "process_id": "GII-2_3_2",
+    "process_num": "2.3.2",
+    "process_title": "EEĮ sąrašas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Positive",
+    "title": "Atidaryti tuščią sąrašą po pirmos registracijos",
+    "preconditions": [
+      "Naujai užregistruotas srautas"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "Sąrašas tuščias; rodomas pranešimas 'įrašų nėra'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 74
+  },
+  {
+    "tc_id": "TC-0078",
+    "sub_id": "T2",
+    "process_id": "GII-2_3_2",
+    "process_num": "2.3.2",
+    "process_title": "EEĮ sąrašas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Positive",
+    "title": "Filtravimas pagal tipą ir datą",
+    "preconditions": [
+      "Sąraše ≥ 10 įrašų skirtingais tipais"
+    ],
+    "steps": [
+      "Pritaikyti filtrą 'tipas = Padangos', 'data nuo'"
+    ],
+    "expected": [
+      "Rodomi tik filtrą atitinkantys įrašai"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 74
+  },
+  {
+    "tc_id": "TC-0079",
+    "sub_id": "T3",
+    "process_id": "GII-2_3_2",
+    "process_num": "2.3.2",
+    "process_title": "EEĮ sąrašas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Edge",
+    "title": "Sąrašas su negaliojančiais klasifikatoriaus tipais",
+    "preconditions": [
+      "Sąraše yra įrašas su tipu, kurio galiojimo data pasibaigusi"
+    ],
+    "steps": [
+      "Atidaryti sąrašą"
+    ],
+    "expected": [
+      "Įrašas matomas su žyma 'tipas negalioja' arba spalviniu žymėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 74
+  },
+  {
+    "tc_id": "TC-0080",
+    "sub_id": "T1",
+    "process_id": "GII-2_3_3",
+    "process_num": "2.3.3",
+    "process_title": "EEĮ sąrašo pildymas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Positive",
+    "title": "Pridėti naują gaminį su pilnais duomenimis",
+    "preconditions": [
+      "Aktyvi srauto registracija",
+      "Aktualus tipas užregistruotas GIIS"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'",
+      "'Pridėti'",
+      "Užpildyti laukus",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas pasirodo sąraše su unikaliu ID"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 75
+  },
+  {
+    "tc_id": "TC-0081",
+    "sub_id": "T2",
+    "process_id": "GII-2_3_3",
+    "process_num": "2.3.3",
+    "process_title": "EEĮ sąrašo pildymas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Positive",
+    "title": "Pakuotės pridėjimas su pirminė/antrinė/tretinė struktūra",
+    "preconditions": [
+      "Aktyvi pakuočių registracija"
+    ],
+    "steps": [
+      "Pridėti prekinį vienetą",
+      "Apibūdinti pakuočių struktūrą"
+    ],
+    "expected": [
+      "Pakuotė įrašoma su visomis sluoksnio dalimis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 75
+  },
+  {
+    "tc_id": "TC-0082",
+    "sub_id": "T3",
+    "process_id": "GII-2_3_3",
+    "process_num": "2.3.3",
+    "process_title": "EEĮ sąrašo pildymas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Negative",
+    "title": "Bandymas pridėti įrašą be aktyvios srauto registracijos",
+    "preconditions": [
+      "Nėra GIIS registracijos srautui"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "'Pridėti' mygtukas neaktyvus arba grąžinama klaida"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 75
+  },
+  {
+    "tc_id": "TC-0083",
+    "sub_id": "T4",
+    "process_id": "GII-2_3_3",
+    "process_num": "2.3.3",
+    "process_title": "EEĮ sąrašo pildymas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Negative",
+    "title": "Neigiamas svoris / kiekis",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pridėti įrašą su svoriu = -1"
+    ],
+    "expected": [
+      "Validacija atmeta su pranešimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 75
+  },
+  {
+    "tc_id": "TC-0084",
+    "sub_id": "T5",
+    "process_id": "GII-2_3_3",
+    "process_num": "2.3.3",
+    "process_title": "EEĮ sąrašo pildymas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Edge",
+    "title": "Sudėties procentai sumuoja ne į 100%",
+    "preconditions": [
+      "Pakuotės įrašas su sudėtimi"
+    ],
+    "steps": [
+      "Įrašyti sluoksnių procentus, sumuojančius į 99% arba 101%"
+    ],
+    "expected": [
+      "Sistema atmeta arba įspėja apie neatitikimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 75
+  },
+  {
+    "tc_id": "TC-0085",
+    "sub_id": "T6",
+    "process_id": "GII-2_3_3",
+    "process_num": "2.3.3",
+    "process_title": "EEĮ sąrašo pildymas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Integration",
+    "title": "XLSX importas pagal šabloną",
+    "preconditions": [
+      "Tinkamas XLSX šablonas"
+    ],
+    "steps": [
+      "Importuoti failą"
+    ],
+    "expected": [
+      "Įrašai sukurti; klaidos surašytos klaidos ataskaitoje"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 75
+  },
+  {
+    "tc_id": "TC-0086",
+    "sub_id": "T1",
+    "process_id": "GII-2_3_4",
+    "process_num": "2.3.4",
+    "process_title": "EEĮ sąrašo koregavimas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Positive",
+    "title": "Atnaujinti gaminio svorį",
+    "preconditions": [
+      "Įrašas egzistuoja, nenaudojamas žurnale paskutinę savaitę"
+    ],
+    "steps": [
+      "Atidaryti įrašą",
+      "Pakeisti svorį",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Sukuriama nauja įrašo versija; istorija išlieka"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 77
+  },
+  {
+    "tc_id": "TC-0087",
+    "sub_id": "T2",
+    "process_id": "GII-2_3_4",
+    "process_num": "2.3.4",
+    "process_title": "EEĮ sąrašo koregavimas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Edge",
+    "title": "Atnaujinimas, kai įrašas naudojamas žurnale",
+    "preconditions": [
+      "Įrašas naudojamas žurnale po paskutinio koregavimo"
+    ],
+    "steps": [
+      "Bandyti atnaujinti su data, ankstesne už paskutinį žurnalo įrašą"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja žurnalo įrašų atnaujinimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 77
+  },
+  {
+    "tc_id": "TC-0088",
+    "sub_id": "T3",
+    "process_id": "GII-2_3_4",
+    "process_num": "2.3.4",
+    "process_title": "EEĮ sąrašo koregavimas",
+    "srautas": "EEI",
+    "srautas_name": "Elektros ir elektroninė įranga (EEĮ)",
+    "type": "Edge",
+    "title": "Pakuotės informacijos atnaujinimas (3.2.5 — speciali operacija)",
+    "preconditions": [
+      "Pakuotės prekinis vienetas"
+    ],
+    "steps": [
+      "Atlikti 'Informacijos atnaujinimą' (ne 'Koregavimą')"
+    ],
+    "expected": [
+      "Įrašoma nauja pakuotės informacija nuo nurodytos datos, nepažeidžiant istorijos"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 77
+  },
+  {
+    "tc_id": "TC-0089",
+    "sub_id": "T1",
+    "process_id": "GII-2_4_1_1",
+    "process_num": "2.4.1.1",
+    "process_title": "Registracija (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Positive",
+    "title": "Sėkminga GIIS registracija su individualia atsakomybe",
+    "preconditions": [
+      "Įmonė užregistruota GPAIS",
+      "Vartotojas turi GII teises"
+    ],
+    "steps": [
+      "Atidaryti 'Registruotis GII sąvade'",
+      "Pasirinkti srautą",
+      "Užpildyti privalomus laukus",
+      "Pasirinkti 'Individualiai'",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Paraiška būsenoje 'Pateikta'",
+      "Vartotojas gauna patvirtinimą el. paštu"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 82
+  },
+  {
+    "tc_id": "TC-0090",
+    "sub_id": "T2",
+    "process_id": "GII-2_4_1_1",
+    "process_num": "2.4.1.1",
+    "process_title": "Registracija (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Positive",
+    "title": "Registracija kolektyviai su licencijuota organizacija",
+    "preconditions": [
+      "Licencijuota organizacija savo paskyroje patvirtino sutartį"
+    ],
+    "steps": [
+      "Pasirinkti srautą",
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją",
+      "Nurodyti laikotarpio pradžią (= sutarties galiojimo data)",
+      "Pateikti"
+    ],
+    "expected": [
+      "Paraiška sukurta su tikslia organizacijos sąsaja"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 82
+  },
+  {
+    "tc_id": "TC-0091",
+    "sub_id": "T3",
+    "process_id": "GII-2_4_1_1",
+    "process_num": "2.4.1.1",
+    "process_title": "Registracija (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Negative",
+    "title": "Privalomi laukai neužpildyti",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą",
+      "Palikti privalomus laukus tuščius",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Sistema rodo aiškų validacijos klaidos pranešimą",
+      "Paraiška nesukurta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 82
+  },
+  {
+    "tc_id": "TC-0092",
+    "sub_id": "T4",
+    "process_id": "GII-2_4_1_1",
+    "process_num": "2.4.1.1",
+    "process_title": "Registracija (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Negative",
+    "title": "Persidengiantys atsakomybės būdų laikotarpiai",
+    "preconditions": [
+      "Egzistuoja ankstesnis aktyvus atsakomybės įrašas"
+    ],
+    "steps": [
+      "Pridėti naują būdą su 'nuo' data ankstesnio būdo laikotarpyje"
+    ],
+    "expected": [
+      "Sistema atmeta su pranešimu apie laikotarpių persidengimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 82
+  },
+  {
+    "tc_id": "TC-0093",
+    "sub_id": "T5",
+    "process_id": "GII-2_4_1_1",
+    "process_num": "2.4.1.1",
+    "process_title": "Registracija (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Edge",
+    "title": "Fizinis asmuo — privalomas veiklą liudijantis dokumentas",
+    "preconditions": [
+      "Vartotojas — fizinis asmuo"
+    ],
+    "steps": [
+      "Pradėti registraciją",
+      "Stebėti, ar pasirodo dokumento tipo ir numerio laukai",
+      "Pasirinkti 'Verslo liudijimas'",
+      "Įrašyti numerį"
+    ],
+    "expected": [
+      "Forma reikalauja dokumento; be jo registracija negalima"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 82
+  },
+  {
+    "tc_id": "TC-0094",
+    "sub_id": "T6",
+    "process_id": "GII-2_4_1_1",
+    "process_num": "2.4.1.1",
+    "process_title": "Registracija (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Edge",
+    "title": "Datos 'nuo' lygi tiekimo rinkai datai",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Nurodyti 'Pradėta tiekti rinkai nuo' = einamoji data",
+      "Užbaigti registraciją"
+    ],
+    "expected": [
+      "Registracija priimta — taisyklės leidžia ne vėliau kaip 1 d. po pirmo tiekimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 82
+  },
+  {
+    "tc_id": "TC-0095",
+    "sub_id": "T7",
+    "process_id": "GII-2_4_1_1",
+    "process_num": "2.4.1.1",
+    "process_title": "Registracija (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Edge",
+    "title": "Licencijuotos organizacijos sąrašas tuščias",
+    "preconditions": [
+      "Organizacija dar nepatvirtino sutarties savo paskyroje"
+    ],
+    "steps": [
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją iš sąrašo"
+    ],
+    "expected": [
+      "Sąrašas tuščias arba reikiamos organizacijos nėra; sistema nukreipia susisiekti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 82
+  },
+  {
+    "tc_id": "TC-0096",
+    "sub_id": "T8",
+    "process_id": "GII-2_4_1_1",
+    "process_num": "2.4.1.1",
+    "process_title": "Registracija (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Permission",
+    "title": "Vartotojas be GII teisės",
+    "preconditions": [
+      "Vartotojui priskirtas tik 'Peržiūra' vaidmuo"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Veiksmas neprieinamas; UI mygtukai paslėpti arba sistema grąžina 'Neturite teisės'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 82
+  },
+  {
+    "tc_id": "TC-0097",
+    "sub_id": "T9",
+    "process_id": "GII-2_4_1_1",
+    "process_num": "2.4.1.1",
+    "process_title": "Registracija (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Integration",
+    "title": "Duomenys iš įmonės profilio užpildomi automatiškai",
+    "preconditions": [
+      "Įmonės GPAIS profilis užpildytas"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą"
+    ],
+    "expected": [
+      "Ryšio duomenys užpildyti pagal profilį; juos galima redaguoti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 82
+  },
+  {
+    "tc_id": "TC-0098",
+    "sub_id": "T1",
+    "process_id": "GII-2_4_1_2",
+    "process_num": "2.4.1.2",
+    "process_title": "Duomenų GIIS koregavimas (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Positive",
+    "title": "Pakeisti atsakingo asmens el. paštą",
+    "preconditions": [
+      "Aktyvi registracija"
+    ],
+    "steps": [
+      "Atidaryti registraciją",
+      "Koreguoti el. paštą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Naujas el. paštas naudojamas notifikacijoms nuo to momento"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 87
+  },
+  {
+    "tc_id": "TC-0099",
+    "sub_id": "T2",
+    "process_id": "GII-2_4_1_2",
+    "process_num": "2.4.1.2",
+    "process_title": "Duomenų GIIS koregavimas (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Positive",
+    "title": "Užbaigti atsakomybės būdą su 'iki' data",
+    "preconditions": [
+      "Aktyvus atsakomybės įrašas be 'iki'"
+    ],
+    "steps": [
+      "Koreguoti",
+      "Įrašyti 'iki' datą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Buvęs įrašas užbaigtas; galima sukurti naują būdą be persidengimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 87
+  },
+  {
+    "tc_id": "TC-0100",
+    "sub_id": "T3",
+    "process_id": "GII-2_4_1_2",
+    "process_num": "2.4.1.2",
+    "process_title": "Duomenų GIIS koregavimas (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Negative",
+    "title": "Pakeitimas atgaline data, kuri pažeidžia istoriją",
+    "preconditions": [
+      "Egzistuoja ankstesnis laikotarpis su 'iki'"
+    ],
+    "steps": [
+      "Bandyti pakeisti 'nuo' datą į ankstesnę nei istorijos pabaiga"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja patvirtinti su perspėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 87
+  },
+  {
+    "tc_id": "TC-0101",
+    "sub_id": "T4",
+    "process_id": "GII-2_4_1_2",
+    "process_num": "2.4.1.2",
+    "process_title": "Duomenų GIIS koregavimas (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Edge",
+    "title": "Koregavimas po ketvirčio suvestinės",
+    "preconditions": [
+      "Patvirtinta ketvirčio suvestinė už ankstesnį ketvirtį"
+    ],
+    "steps": [
+      "Atlikti koregavimą, paveikiantį to ketvirčio duomenis"
+    ],
+    "expected": [
+      "Sistema perspėja, kad gali reikėti perskaičiuoti suvestinę / tikslinti metinę ataskaitą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 87
+  },
+  {
+    "tc_id": "TC-0102",
+    "sub_id": "T1",
+    "process_id": "GII-2_4_1_3",
+    "process_num": "2.4.1.3",
+    "process_title": "Registracijos peržiūra (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Positive",
+    "title": "Peržiūrėti aktyvią ir istorinę registracijas",
+    "preconditions": [
+      "Yra bent vienas istorinis ir vienas aktyvus įrašas"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Matomi visi įrašai su 'nuo'/'iki' datomis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 91
+  },
+  {
+    "tc_id": "TC-0103",
+    "sub_id": "T2",
+    "process_id": "GII-2_4_1_3",
+    "process_num": "2.4.1.3",
+    "process_title": "Registracijos peržiūra (alyvos)",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Permission",
+    "title": "Trečiosios šalies prieiga",
+    "preconditions": [
+      "Vartotojas — kitos įmonės GII"
+    ],
+    "steps": [
+      "Bandyti pasiekti svetimą registraciją"
+    ],
+    "expected": [
+      "Prieiga uždrausta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 91
+  },
+  {
+    "tc_id": "TC-0104",
+    "sub_id": "T1",
+    "process_id": "GII-2_4_2",
+    "process_num": "2.4.2",
+    "process_title": "Alyvų sąrašas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Positive",
+    "title": "Atidaryti tuščią sąrašą po pirmos registracijos",
+    "preconditions": [
+      "Naujai užregistruotas srautas"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "Sąrašas tuščias; rodomas pranešimas 'įrašų nėra'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 92
+  },
+  {
+    "tc_id": "TC-0105",
+    "sub_id": "T2",
+    "process_id": "GII-2_4_2",
+    "process_num": "2.4.2",
+    "process_title": "Alyvų sąrašas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Positive",
+    "title": "Filtravimas pagal tipą ir datą",
+    "preconditions": [
+      "Sąraše ≥ 10 įrašų skirtingais tipais"
+    ],
+    "steps": [
+      "Pritaikyti filtrą 'tipas = Padangos', 'data nuo'"
+    ],
+    "expected": [
+      "Rodomi tik filtrą atitinkantys įrašai"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 92
+  },
+  {
+    "tc_id": "TC-0106",
+    "sub_id": "T3",
+    "process_id": "GII-2_4_2",
+    "process_num": "2.4.2",
+    "process_title": "Alyvų sąrašas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Edge",
+    "title": "Sąrašas su negaliojančiais klasifikatoriaus tipais",
+    "preconditions": [
+      "Sąraše yra įrašas su tipu, kurio galiojimo data pasibaigusi"
+    ],
+    "steps": [
+      "Atidaryti sąrašą"
+    ],
+    "expected": [
+      "Įrašas matomas su žyma 'tipas negalioja' arba spalviniu žymėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 92
+  },
+  {
+    "tc_id": "TC-0107",
+    "sub_id": "T1",
+    "process_id": "GII-2_4_3",
+    "process_num": "2.4.3",
+    "process_title": "Alyvų sąrašo pildymas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Positive",
+    "title": "Pridėti naują gaminį su pilnais duomenimis",
+    "preconditions": [
+      "Aktyvi srauto registracija",
+      "Aktualus tipas užregistruotas GIIS"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'",
+      "'Pridėti'",
+      "Užpildyti laukus",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas pasirodo sąraše su unikaliu ID"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 93
+  },
+  {
+    "tc_id": "TC-0108",
+    "sub_id": "T2",
+    "process_id": "GII-2_4_3",
+    "process_num": "2.4.3",
+    "process_title": "Alyvų sąrašo pildymas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Positive",
+    "title": "Pakuotės pridėjimas su pirminė/antrinė/tretinė struktūra",
+    "preconditions": [
+      "Aktyvi pakuočių registracija"
+    ],
+    "steps": [
+      "Pridėti prekinį vienetą",
+      "Apibūdinti pakuočių struktūrą"
+    ],
+    "expected": [
+      "Pakuotė įrašoma su visomis sluoksnio dalimis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 93
+  },
+  {
+    "tc_id": "TC-0109",
+    "sub_id": "T3",
+    "process_id": "GII-2_4_3",
+    "process_num": "2.4.3",
+    "process_title": "Alyvų sąrašo pildymas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Negative",
+    "title": "Bandymas pridėti įrašą be aktyvios srauto registracijos",
+    "preconditions": [
+      "Nėra GIIS registracijos srautui"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "'Pridėti' mygtukas neaktyvus arba grąžinama klaida"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 93
+  },
+  {
+    "tc_id": "TC-0110",
+    "sub_id": "T4",
+    "process_id": "GII-2_4_3",
+    "process_num": "2.4.3",
+    "process_title": "Alyvų sąrašo pildymas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Negative",
+    "title": "Neigiamas svoris / kiekis",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pridėti įrašą su svoriu = -1"
+    ],
+    "expected": [
+      "Validacija atmeta su pranešimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 93
+  },
+  {
+    "tc_id": "TC-0111",
+    "sub_id": "T5",
+    "process_id": "GII-2_4_3",
+    "process_num": "2.4.3",
+    "process_title": "Alyvų sąrašo pildymas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Edge",
+    "title": "Sudėties procentai sumuoja ne į 100%",
+    "preconditions": [
+      "Pakuotės įrašas su sudėtimi"
+    ],
+    "steps": [
+      "Įrašyti sluoksnių procentus, sumuojančius į 99% arba 101%"
+    ],
+    "expected": [
+      "Sistema atmeta arba įspėja apie neatitikimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 93
+  },
+  {
+    "tc_id": "TC-0112",
+    "sub_id": "T6",
+    "process_id": "GII-2_4_3",
+    "process_num": "2.4.3",
+    "process_title": "Alyvų sąrašo pildymas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Integration",
+    "title": "XLSX importas pagal šabloną",
+    "preconditions": [
+      "Tinkamas XLSX šablonas"
+    ],
+    "steps": [
+      "Importuoti failą"
+    ],
+    "expected": [
+      "Įrašai sukurti; klaidos surašytos klaidos ataskaitoje"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 93
+  },
+  {
+    "tc_id": "TC-0113",
+    "sub_id": "T1",
+    "process_id": "GII-2_4_4",
+    "process_num": "2.4.4",
+    "process_title": "Alyvų sąrašo koregavimas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Positive",
+    "title": "Atnaujinti gaminio svorį",
+    "preconditions": [
+      "Įrašas egzistuoja, nenaudojamas žurnale paskutinę savaitę"
+    ],
+    "steps": [
+      "Atidaryti įrašą",
+      "Pakeisti svorį",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Sukuriama nauja įrašo versija; istorija išlieka"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 96
+  },
+  {
+    "tc_id": "TC-0114",
+    "sub_id": "T2",
+    "process_id": "GII-2_4_4",
+    "process_num": "2.4.4",
+    "process_title": "Alyvų sąrašo koregavimas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Edge",
+    "title": "Atnaujinimas, kai įrašas naudojamas žurnale",
+    "preconditions": [
+      "Įrašas naudojamas žurnale po paskutinio koregavimo"
+    ],
+    "steps": [
+      "Bandyti atnaujinti su data, ankstesne už paskutinį žurnalo įrašą"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja žurnalo įrašų atnaujinimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 96
+  },
+  {
+    "tc_id": "TC-0115",
+    "sub_id": "T3",
+    "process_id": "GII-2_4_4",
+    "process_num": "2.4.4",
+    "process_title": "Alyvų sąrašo koregavimas",
+    "srautas": "AL",
+    "srautas_name": "Alyvos",
+    "type": "Edge",
+    "title": "Pakuotės informacijos atnaujinimas (3.2.5 — speciali operacija)",
+    "preconditions": [
+      "Pakuotės prekinis vienetas"
+    ],
+    "steps": [
+      "Atlikti 'Informacijos atnaujinimą' (ne 'Koregavimą')"
+    ],
+    "expected": [
+      "Įrašoma nauja pakuotės informacija nuo nurodytos datos, nepažeidžiant istorijos"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 96
+  },
+  {
+    "tc_id": "TC-0116",
+    "sub_id": "T1",
+    "process_id": "GII-2_5_1_1",
+    "process_num": "2.5.1.1",
+    "process_title": "Registracija (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Positive",
+    "title": "Sėkminga GIIS registracija su individualia atsakomybe",
+    "preconditions": [
+      "Įmonė užregistruota GPAIS",
+      "Vartotojas turi GII teises"
+    ],
+    "steps": [
+      "Atidaryti 'Registruotis GII sąvade'",
+      "Pasirinkti srautą",
+      "Užpildyti privalomus laukus",
+      "Pasirinkti 'Individualiai'",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Paraiška būsenoje 'Pateikta'",
+      "Vartotojas gauna patvirtinimą el. paštu"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 100
+  },
+  {
+    "tc_id": "TC-0117",
+    "sub_id": "T2",
+    "process_id": "GII-2_5_1_1",
+    "process_num": "2.5.1.1",
+    "process_title": "Registracija (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Positive",
+    "title": "Registracija kolektyviai su licencijuota organizacija",
+    "preconditions": [
+      "Licencijuota organizacija savo paskyroje patvirtino sutartį"
+    ],
+    "steps": [
+      "Pasirinkti srautą",
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją",
+      "Nurodyti laikotarpio pradžią (= sutarties galiojimo data)",
+      "Pateikti"
+    ],
+    "expected": [
+      "Paraiška sukurta su tikslia organizacijos sąsaja"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 100
+  },
+  {
+    "tc_id": "TC-0118",
+    "sub_id": "T3",
+    "process_id": "GII-2_5_1_1",
+    "process_num": "2.5.1.1",
+    "process_title": "Registracija (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Negative",
+    "title": "Privalomi laukai neužpildyti",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą",
+      "Palikti privalomus laukus tuščius",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Sistema rodo aiškų validacijos klaidos pranešimą",
+      "Paraiška nesukurta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 100
+  },
+  {
+    "tc_id": "TC-0119",
+    "sub_id": "T4",
+    "process_id": "GII-2_5_1_1",
+    "process_num": "2.5.1.1",
+    "process_title": "Registracija (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Negative",
+    "title": "Persidengiantys atsakomybės būdų laikotarpiai",
+    "preconditions": [
+      "Egzistuoja ankstesnis aktyvus atsakomybės įrašas"
+    ],
+    "steps": [
+      "Pridėti naują būdą su 'nuo' data ankstesnio būdo laikotarpyje"
+    ],
+    "expected": [
+      "Sistema atmeta su pranešimu apie laikotarpių persidengimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 100
+  },
+  {
+    "tc_id": "TC-0120",
+    "sub_id": "T5",
+    "process_id": "GII-2_5_1_1",
+    "process_num": "2.5.1.1",
+    "process_title": "Registracija (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Edge",
+    "title": "Fizinis asmuo — privalomas veiklą liudijantis dokumentas",
+    "preconditions": [
+      "Vartotojas — fizinis asmuo"
+    ],
+    "steps": [
+      "Pradėti registraciją",
+      "Stebėti, ar pasirodo dokumento tipo ir numerio laukai",
+      "Pasirinkti 'Verslo liudijimas'",
+      "Įrašyti numerį"
+    ],
+    "expected": [
+      "Forma reikalauja dokumento; be jo registracija negalima"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 100
+  },
+  {
+    "tc_id": "TC-0121",
+    "sub_id": "T6",
+    "process_id": "GII-2_5_1_1",
+    "process_num": "2.5.1.1",
+    "process_title": "Registracija (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Edge",
+    "title": "Datos 'nuo' lygi tiekimo rinkai datai",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Nurodyti 'Pradėta tiekti rinkai nuo' = einamoji data",
+      "Užbaigti registraciją"
+    ],
+    "expected": [
+      "Registracija priimta — taisyklės leidžia ne vėliau kaip 1 d. po pirmo tiekimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 100
+  },
+  {
+    "tc_id": "TC-0122",
+    "sub_id": "T7",
+    "process_id": "GII-2_5_1_1",
+    "process_num": "2.5.1.1",
+    "process_title": "Registracija (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Edge",
+    "title": "Licencijuotos organizacijos sąrašas tuščias",
+    "preconditions": [
+      "Organizacija dar nepatvirtino sutarties savo paskyroje"
+    ],
+    "steps": [
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją iš sąrašo"
+    ],
+    "expected": [
+      "Sąrašas tuščias arba reikiamos organizacijos nėra; sistema nukreipia susisiekti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 100
+  },
+  {
+    "tc_id": "TC-0123",
+    "sub_id": "T8",
+    "process_id": "GII-2_5_1_1",
+    "process_num": "2.5.1.1",
+    "process_title": "Registracija (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Permission",
+    "title": "Vartotojas be GII teisės",
+    "preconditions": [
+      "Vartotojui priskirtas tik 'Peržiūra' vaidmuo"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Veiksmas neprieinamas; UI mygtukai paslėpti arba sistema grąžina 'Neturite teisės'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 100
+  },
+  {
+    "tc_id": "TC-0124",
+    "sub_id": "T9",
+    "process_id": "GII-2_5_1_1",
+    "process_num": "2.5.1.1",
+    "process_title": "Registracija (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Integration",
+    "title": "Duomenys iš įmonės profilio užpildomi automatiškai",
+    "preconditions": [
+      "Įmonės GPAIS profilis užpildytas"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą"
+    ],
+    "expected": [
+      "Ryšio duomenys užpildyti pagal profilį; juos galima redaguoti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 100
+  },
+  {
+    "tc_id": "TC-0125",
+    "sub_id": "T1",
+    "process_id": "GII-2_5_1_2",
+    "process_num": "2.5.1.2",
+    "process_title": "Duomenų GIIS koregavimas (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Positive",
+    "title": "Pakeisti atsakingo asmens el. paštą",
+    "preconditions": [
+      "Aktyvi registracija"
+    ],
+    "steps": [
+      "Atidaryti registraciją",
+      "Koreguoti el. paštą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Naujas el. paštas naudojamas notifikacijoms nuo to momento"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 105
+  },
+  {
+    "tc_id": "TC-0126",
+    "sub_id": "T2",
+    "process_id": "GII-2_5_1_2",
+    "process_num": "2.5.1.2",
+    "process_title": "Duomenų GIIS koregavimas (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Positive",
+    "title": "Užbaigti atsakomybės būdą su 'iki' data",
+    "preconditions": [
+      "Aktyvus atsakomybės įrašas be 'iki'"
+    ],
+    "steps": [
+      "Koreguoti",
+      "Įrašyti 'iki' datą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Buvęs įrašas užbaigtas; galima sukurti naują būdą be persidengimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 105
+  },
+  {
+    "tc_id": "TC-0127",
+    "sub_id": "T3",
+    "process_id": "GII-2_5_1_2",
+    "process_num": "2.5.1.2",
+    "process_title": "Duomenų GIIS koregavimas (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Negative",
+    "title": "Pakeitimas atgaline data, kuri pažeidžia istoriją",
+    "preconditions": [
+      "Egzistuoja ankstesnis laikotarpis su 'iki'"
+    ],
+    "steps": [
+      "Bandyti pakeisti 'nuo' datą į ankstesnę nei istorijos pabaiga"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja patvirtinti su perspėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 105
+  },
+  {
+    "tc_id": "TC-0128",
+    "sub_id": "T4",
+    "process_id": "GII-2_5_1_2",
+    "process_num": "2.5.1.2",
+    "process_title": "Duomenų GIIS koregavimas (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Edge",
+    "title": "Koregavimas po ketvirčio suvestinės",
+    "preconditions": [
+      "Patvirtinta ketvirčio suvestinė už ankstesnį ketvirtį"
+    ],
+    "steps": [
+      "Atlikti koregavimą, paveikiantį to ketvirčio duomenis"
+    ],
+    "expected": [
+      "Sistema perspėja, kad gali reikėti perskaičiuoti suvestinę / tikslinti metinę ataskaitą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 105
+  },
+  {
+    "tc_id": "TC-0129",
+    "sub_id": "T1",
+    "process_id": "GII-2_5_1_3",
+    "process_num": "2.5.1.3",
+    "process_title": "Registracijos peržiūra (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Positive",
+    "title": "Peržiūrėti aktyvią ir istorinę registracijas",
+    "preconditions": [
+      "Yra bent vienas istorinis ir vienas aktyvus įrašas"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Matomi visi įrašai su 'nuo'/'iki' datomis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 109
+  },
+  {
+    "tc_id": "TC-0130",
+    "sub_id": "T2",
+    "process_id": "GII-2_5_1_3",
+    "process_num": "2.5.1.3",
+    "process_title": "Registracijos peržiūra (TP)",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Permission",
+    "title": "Trečiosios šalies prieiga",
+    "preconditions": [
+      "Vartotojas — kitos įmonės GII"
+    ],
+    "steps": [
+      "Bandyti pasiekti svetimą registraciją"
+    ],
+    "expected": [
+      "Prieiga uždrausta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 109
+  },
+  {
+    "tc_id": "TC-0131",
+    "sub_id": "T1",
+    "process_id": "GII-2_5_2",
+    "process_num": "2.5.2",
+    "process_title": "Transporto priemonių sąrašas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Positive",
+    "title": "Atidaryti tuščią sąrašą po pirmos registracijos",
+    "preconditions": [
+      "Naujai užregistruotas srautas"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "Sąrašas tuščias; rodomas pranešimas 'įrašų nėra'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 110
+  },
+  {
+    "tc_id": "TC-0132",
+    "sub_id": "T2",
+    "process_id": "GII-2_5_2",
+    "process_num": "2.5.2",
+    "process_title": "Transporto priemonių sąrašas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Positive",
+    "title": "Filtravimas pagal tipą ir datą",
+    "preconditions": [
+      "Sąraše ≥ 10 įrašų skirtingais tipais"
+    ],
+    "steps": [
+      "Pritaikyti filtrą 'tipas = Padangos', 'data nuo'"
+    ],
+    "expected": [
+      "Rodomi tik filtrą atitinkantys įrašai"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 110
+  },
+  {
+    "tc_id": "TC-0133",
+    "sub_id": "T3",
+    "process_id": "GII-2_5_2",
+    "process_num": "2.5.2",
+    "process_title": "Transporto priemonių sąrašas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Edge",
+    "title": "Sąrašas su negaliojančiais klasifikatoriaus tipais",
+    "preconditions": [
+      "Sąraše yra įrašas su tipu, kurio galiojimo data pasibaigusi"
+    ],
+    "steps": [
+      "Atidaryti sąrašą"
+    ],
+    "expected": [
+      "Įrašas matomas su žyma 'tipas negalioja' arba spalviniu žymėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 110
+  },
+  {
+    "tc_id": "TC-0134",
+    "sub_id": "T1",
+    "process_id": "GII-2_5_3",
+    "process_num": "2.5.3",
+    "process_title": "Transporto priemonių sąrašo pildymas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Positive",
+    "title": "Pridėti naują gaminį su pilnais duomenimis",
+    "preconditions": [
+      "Aktyvi srauto registracija",
+      "Aktualus tipas užregistruotas GIIS"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'",
+      "'Pridėti'",
+      "Užpildyti laukus",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas pasirodo sąraše su unikaliu ID"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 111
+  },
+  {
+    "tc_id": "TC-0135",
+    "sub_id": "T2",
+    "process_id": "GII-2_5_3",
+    "process_num": "2.5.3",
+    "process_title": "Transporto priemonių sąrašo pildymas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Positive",
+    "title": "Pakuotės pridėjimas su pirminė/antrinė/tretinė struktūra",
+    "preconditions": [
+      "Aktyvi pakuočių registracija"
+    ],
+    "steps": [
+      "Pridėti prekinį vienetą",
+      "Apibūdinti pakuočių struktūrą"
+    ],
+    "expected": [
+      "Pakuotė įrašoma su visomis sluoksnio dalimis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 111
+  },
+  {
+    "tc_id": "TC-0136",
+    "sub_id": "T3",
+    "process_id": "GII-2_5_3",
+    "process_num": "2.5.3",
+    "process_title": "Transporto priemonių sąrašo pildymas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Negative",
+    "title": "Bandymas pridėti įrašą be aktyvios srauto registracijos",
+    "preconditions": [
+      "Nėra GIIS registracijos srautui"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "'Pridėti' mygtukas neaktyvus arba grąžinama klaida"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 111
+  },
+  {
+    "tc_id": "TC-0137",
+    "sub_id": "T4",
+    "process_id": "GII-2_5_3",
+    "process_num": "2.5.3",
+    "process_title": "Transporto priemonių sąrašo pildymas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Negative",
+    "title": "Neigiamas svoris / kiekis",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pridėti įrašą su svoriu = -1"
+    ],
+    "expected": [
+      "Validacija atmeta su pranešimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 111
+  },
+  {
+    "tc_id": "TC-0138",
+    "sub_id": "T5",
+    "process_id": "GII-2_5_3",
+    "process_num": "2.5.3",
+    "process_title": "Transporto priemonių sąrašo pildymas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Edge",
+    "title": "Sudėties procentai sumuoja ne į 100%",
+    "preconditions": [
+      "Pakuotės įrašas su sudėtimi"
+    ],
+    "steps": [
+      "Įrašyti sluoksnių procentus, sumuojančius į 99% arba 101%"
+    ],
+    "expected": [
+      "Sistema atmeta arba įspėja apie neatitikimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 111
+  },
+  {
+    "tc_id": "TC-0139",
+    "sub_id": "T6",
+    "process_id": "GII-2_5_3",
+    "process_num": "2.5.3",
+    "process_title": "Transporto priemonių sąrašo pildymas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Integration",
+    "title": "XLSX importas pagal šabloną",
+    "preconditions": [
+      "Tinkamas XLSX šablonas"
+    ],
+    "steps": [
+      "Importuoti failą"
+    ],
+    "expected": [
+      "Įrašai sukurti; klaidos surašytos klaidos ataskaitoje"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 111
+  },
+  {
+    "tc_id": "TC-0140",
+    "sub_id": "T1",
+    "process_id": "GII-2_5_4",
+    "process_num": "2.5.4",
+    "process_title": "Transporto priemonių sąrašo koregavimas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Positive",
+    "title": "Atnaujinti gaminio svorį",
+    "preconditions": [
+      "Įrašas egzistuoja, nenaudojamas žurnale paskutinę savaitę"
+    ],
+    "steps": [
+      "Atidaryti įrašą",
+      "Pakeisti svorį",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Sukuriama nauja įrašo versija; istorija išlieka"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 114
+  },
+  {
+    "tc_id": "TC-0141",
+    "sub_id": "T2",
+    "process_id": "GII-2_5_4",
+    "process_num": "2.5.4",
+    "process_title": "Transporto priemonių sąrašo koregavimas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Edge",
+    "title": "Atnaujinimas, kai įrašas naudojamas žurnale",
+    "preconditions": [
+      "Įrašas naudojamas žurnale po paskutinio koregavimo"
+    ],
+    "steps": [
+      "Bandyti atnaujinti su data, ankstesne už paskutinį žurnalo įrašą"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja žurnalo įrašų atnaujinimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 114
+  },
+  {
+    "tc_id": "TC-0142",
+    "sub_id": "T3",
+    "process_id": "GII-2_5_4",
+    "process_num": "2.5.4",
+    "process_title": "Transporto priemonių sąrašo koregavimas",
+    "srautas": "TP",
+    "srautas_name": "Transporto priemonės",
+    "type": "Edge",
+    "title": "Pakuotės informacijos atnaujinimas (3.2.5 — speciali operacija)",
+    "preconditions": [
+      "Pakuotės prekinis vienetas"
+    ],
+    "steps": [
+      "Atlikti 'Informacijos atnaujinimą' (ne 'Koregavimą')"
+    ],
+    "expected": [
+      "Įrašoma nauja pakuotės informacija nuo nurodytos datos, nepažeidžiant istorijos"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 114
+  },
+  {
+    "tc_id": "TC-0143",
+    "sub_id": "T1",
+    "process_id": "GII-2_6_1",
+    "process_num": "2.6.1",
+    "process_title": "Naujas žurnalas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Sukurti naują I ketv. žurnalą",
+    "preconditions": [
+      "Aktyvi srauto registracija",
+      "≥ 1 įrašas sąraše"
+    ],
+    "steps": [
+      "'Apskaitos žurnalai' → 'Naujas'",
+      "Pasirinkti ketvirtį Q1, metus",
+      "Sukurti"
+    ],
+    "expected": [
+      "Žurnalas matomas sąraše, paruoštas pildyti"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 115
+  },
+  {
+    "tc_id": "TC-0144",
+    "sub_id": "T2",
+    "process_id": "GII-2_6_1",
+    "process_num": "2.6.1",
+    "process_title": "Naujas žurnalas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Negative",
+    "title": "Sukurti antrąjį žurnalą tam pačiam ketvirčiui",
+    "preconditions": [
+      "Egzistuoja Q1 žurnalas"
+    ],
+    "steps": [
+      "Bandyti sukurti dar vieną Q1 žurnalą tam pačiam srautui"
+    ],
+    "expected": [
+      "Sistema atmeta — vienas žurnalas vienam ketvirčiui"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 115
+  },
+  {
+    "tc_id": "TC-0145",
+    "sub_id": "T3",
+    "process_id": "GII-2_6_1",
+    "process_num": "2.6.1",
+    "process_title": "Naujas žurnalas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Negative",
+    "title": "Ateities ketvirtis",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pasirinkti Q4 ateinančiais metais"
+    ],
+    "expected": [
+      "Sistema atmeta; ketvirtis turi būti einamasis ar praėjęs"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 115
+  },
+  {
+    "tc_id": "TC-0146",
+    "sub_id": "T1",
+    "process_id": "GII-2_6_2",
+    "process_num": "2.6.2",
+    "process_title": "Gaminių apskaitos žurnalo pildymas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Įrašyti tiekimo rinkai įvykį",
+    "preconditions": [
+      "Egzistuoja einamojo ketvirčio žurnalas"
+    ],
+    "steps": [
+      "'Pridėti įrašą'",
+      "Pasirinkti gaminį",
+      "Tipas = 'Tiekimas LR vidaus rinkai'",
+      "Data, kiekis",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas patenka į žurnalą; suvestinė automatiškai atnaujinama"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 117
+  },
+  {
+    "tc_id": "TC-0147",
+    "sub_id": "T2",
+    "process_id": "GII-2_6_2",
+    "process_num": "2.6.2",
+    "process_title": "Gaminių apskaitos žurnalo pildymas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Eksporto įrašas su pagrindžiančiais dokumentais",
+    "preconditions": [
+      "Eksporto sutartis su trečiuoju asmeniu užregistruota"
+    ],
+    "steps": [
+      "Pridėti įrašą",
+      "Tipas = 'Eksportas'",
+      "Pridėti dokumentus"
+    ],
+    "expected": [
+      "Įrašas sukurtas su prikabintais dokumentais"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 117
+  },
+  {
+    "tc_id": "TC-0148",
+    "sub_id": "T3",
+    "process_id": "GII-2_6_2",
+    "process_num": "2.6.2",
+    "process_title": "Gaminių apskaitos žurnalo pildymas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Negative",
+    "title": "Eksporto įrašas be dokumentų",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pridėti eksporto įrašą be dokumentų"
+    ],
+    "expected": [
+      "Sistema reikalauja dokumentų; įrašas neišsaugomas"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 117
+  },
+  {
+    "tc_id": "TC-0149",
+    "sub_id": "T4",
+    "process_id": "GII-2_6_2",
+    "process_num": "2.6.2",
+    "process_title": "Gaminių apskaitos žurnalo pildymas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Negative",
+    "title": "Kiekis = 0 arba neigiamas (ne grąžinimui)",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Įrašyti kiekis = 0"
+    ],
+    "expected": [
+      "Validacija atmeta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 117
+  },
+  {
+    "tc_id": "TC-0150",
+    "sub_id": "T5",
+    "process_id": "GII-2_6_2",
+    "process_num": "2.6.2",
+    "process_title": "Gaminių apskaitos žurnalo pildymas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Edge",
+    "title": "Operacijos data ne to ketvirčio",
+    "preconditions": [
+      "Q1 žurnalas atidarytas"
+    ],
+    "steps": [
+      "Įrašyti operacijos datą iš Q2"
+    ],
+    "expected": [
+      "Sistema atmeta arba siūlo perkelti į teisingą žurnalą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 117
+  },
+  {
+    "tc_id": "TC-0151",
+    "sub_id": "T6",
+    "process_id": "GII-2_6_2",
+    "process_num": "2.6.2",
+    "process_title": "Gaminių apskaitos žurnalo pildymas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Edge",
+    "title": "Grąžinimo įrašas, viršijantis tiekimo kiekį",
+    "preconditions": [
+      "Tiekimas: 100 kg; grąžinimas: 120 kg"
+    ],
+    "steps": [
+      "Pridėti grąžinimo įrašą 120 kg"
+    ],
+    "expected": [
+      "Sistema įspėja apie galimą duomenų klaidą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 117
+  },
+  {
+    "tc_id": "TC-0152",
+    "sub_id": "T7",
+    "process_id": "GII-2_6_2",
+    "process_num": "2.6.2",
+    "process_title": "Gaminių apskaitos žurnalo pildymas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Integration",
+    "title": "Suminių pakuočių apskaitos pildymas (3.3.5)",
+    "preconditions": [
+      "Pakuočių žurnalas, suminis būdas"
+    ],
+    "steps": [
+      "Pildyti suminius duomenis pagal medžiagas"
+    ],
+    "expected": [
+      "Suminiai duomenys įrašomi atskirai nuo prekinių vienetų"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 117
+  },
+  {
+    "tc_id": "TC-0153",
+    "sub_id": "T1",
+    "process_id": "GII-2_6_3",
+    "process_num": "2.6.3",
+    "process_title": "Žurnalo įrašų redagavimas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Redaguoti įrašą iki suvestinės",
+    "preconditions": [
+      "Įrašas žurnale; suvestinė nesuformuota"
+    ],
+    "steps": [
+      "Atidaryti",
+      "Pakeisti",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas atnaujintas"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 120
+  },
+  {
+    "tc_id": "TC-0154",
+    "sub_id": "T2",
+    "process_id": "GII-2_6_3",
+    "process_num": "2.6.3",
+    "process_title": "Žurnalo įrašų redagavimas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Negative",
+    "title": "Redagavimas, pažeidžiantis validaciją",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pakeisti kiekį į neigiamą"
+    ],
+    "expected": [
+      "Validacija atmeta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 120
+  },
+  {
+    "tc_id": "TC-0155",
+    "sub_id": "T1",
+    "process_id": "GII-2_6_4",
+    "process_num": "2.6.4",
+    "process_title": "Žurnalo, kurio suvestinė jau suformuota, redagavimas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Redagavimas po suvestinės — sistema perspėja",
+    "preconditions": [
+      "Patvirtinta suvestinė"
+    ],
+    "steps": [
+      "Atidaryti žurnalą",
+      "Pakeisti įrašą"
+    ],
+    "expected": [
+      "Sistema rodo perspėjimą",
+      "Po patvirtinimo suvestinė anuliuojama / perskaičiuojama"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 121
+  },
+  {
+    "tc_id": "TC-0156",
+    "sub_id": "T2",
+    "process_id": "GII-2_6_4",
+    "process_num": "2.6.4",
+    "process_title": "Žurnalo, kurio suvestinė jau suformuota, redagavimas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Edge",
+    "title": "Suvestinė įtraukta į pateiktą metinę ataskaitą",
+    "preconditions": [
+      "Metinė ataskaita 'Pateikta'"
+    ],
+    "steps": [
+      "Bandyti redaguoti žurnalą"
+    ],
+    "expected": [
+      "Sistema reikalauja, kad pirmiausia būtų inicijuotas metinės ataskaitos tikslinimas"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 121
+  },
+  {
+    "tc_id": "TC-0157",
+    "sub_id": "T3",
+    "process_id": "GII-2_6_4",
+    "process_num": "2.6.4",
+    "process_title": "Žurnalo, kurio suvestinė jau suformuota, redagavimas",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Integration",
+    "title": "Audito pėdsakas",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Atlikti redagavimą"
+    ],
+    "expected": [
+      "Sistema fiksuoja įrašą su data, vartotoju, prieš/po reikšmėmis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 121
+  },
+  {
+    "tc_id": "TC-0158",
+    "sub_id": "T1",
+    "process_id": "GII-2_7_1",
+    "process_num": "2.7.1",
+    "process_title": "Suvestinės formavimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Suformuoti suvestinę pasibaigus ketvirčiui",
+    "preconditions": [
+      "Q1 žurnalas užpildytas"
+    ],
+    "steps": [
+      "'Suvestinės' → 'Formuoti' Q1"
+    ],
+    "expected": [
+      "Suvestinė būsenoje 'Suformuota'; el. paštu siunčiamas pranešimas"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 123
+  },
+  {
+    "tc_id": "TC-0159",
+    "sub_id": "T2",
+    "process_id": "GII-2_7_1",
+    "process_num": "2.7.1",
+    "process_title": "Suvestinės formavimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Tuščio žurnalo suvestinė",
+    "preconditions": [
+      "Q1 žurnalas tuščias"
+    ],
+    "steps": [
+      "Formuoti suvestinę"
+    ],
+    "expected": [
+      "Suvestinė su 0 reikšmėmis; vis tiek leidžiama tvirtinti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 123
+  },
+  {
+    "tc_id": "TC-0160",
+    "sub_id": "T3",
+    "process_id": "GII-2_7_1",
+    "process_num": "2.7.1",
+    "process_title": "Suvestinės formavimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Negative",
+    "title": "Ateities ketvirčio suvestinė",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Bandyti formuoti Q3 dar einant Q2"
+    ],
+    "expected": [
+      "Sistema atmeta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 123
+  },
+  {
+    "tc_id": "TC-0161",
+    "sub_id": "T4",
+    "process_id": "GII-2_7_1",
+    "process_num": "2.7.1",
+    "process_title": "Suvestinės formavimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Edge",
+    "title": "Žurnalas su negaliojančiais tipais",
+    "preconditions": [
+      "Sąraše ≥ 1 tipas su pasibaigusiu galiojimu"
+    ],
+    "steps": [
+      "Formuoti suvestinę"
+    ],
+    "expected": [
+      "Suvestinė formuojama, bet rodomas perspėjimas su sąrašu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 123
+  },
+  {
+    "tc_id": "TC-0162",
+    "sub_id": "T1",
+    "process_id": "GII-2_7_2",
+    "process_num": "2.7.2",
+    "process_title": "Suvestinės tvirtinimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Patvirtinti suvestinę laiku",
+    "preconditions": [
+      "Suvestinė 'Suformuota'; terminas dar nepasibaigęs"
+    ],
+    "steps": [
+      "'Tvirtinti'",
+      "Patvirtinti dialoge"
+    ],
+    "expected": [
+      "Būsena 'Patvirtinta'; siunčiama notifikacija"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 129
+  },
+  {
+    "tc_id": "TC-0163",
+    "sub_id": "T2",
+    "process_id": "GII-2_7_2",
+    "process_num": "2.7.2",
+    "process_title": "Suvestinės tvirtinimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Negative",
+    "title": "Tvirtinimas trūkstant dokumentų",
+    "preconditions": [
+      "Suvestinė reikalauja prikabintų dokumentų, jų nėra"
+    ],
+    "steps": [
+      "Bandyti tvirtinti"
+    ],
+    "expected": [
+      "Sistema atmeta nurodydama trūkumus"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 129
+  },
+  {
+    "tc_id": "TC-0164",
+    "sub_id": "T3",
+    "process_id": "GII-2_7_2",
+    "process_num": "2.7.2",
+    "process_title": "Suvestinės tvirtinimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Integration",
+    "title": "Žurnalo režimo pasikeitimas po tvirtinimo",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Patvirtinti suvestinę",
+      "Atidaryti žurnalą"
+    ],
+    "expected": [
+      "Žurnalas yra 'po-suvestinės' režime"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 129
+  },
+  {
+    "tc_id": "TC-0165",
+    "sub_id": "T1",
+    "process_id": "GII-2_7_3",
+    "process_num": "2.7.3",
+    "process_title": "Vėlavimas patvirtinti suvestinę (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Patvirtinti po termino",
+    "preconditions": [
+      "Terminas pasibaigęs"
+    ],
+    "steps": [
+      "Atidaryti",
+      "Tvirtinti"
+    ],
+    "expected": [
+      "Suvestinė patvirtinta su žyma 'pavėluota'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 130
+  },
+  {
+    "tc_id": "TC-0166",
+    "sub_id": "T2",
+    "process_id": "GII-2_7_3",
+    "process_num": "2.7.3",
+    "process_title": "Vėlavimas patvirtinti suvestinę (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Integration",
+    "title": "Priminimo el. laiškas",
+    "preconditions": [
+      "Likę 3 d. iki termino"
+    ],
+    "steps": [
+      "Sulaukti automatinio priminimo"
+    ],
+    "expected": [
+      "Vartotojas gauna laišką su nuoroda į suvestinę"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 130
+  },
+  {
+    "tc_id": "TC-0167",
+    "sub_id": "T3",
+    "process_id": "GII-2_7_3",
+    "process_num": "2.7.3",
+    "process_title": "Vėlavimas patvirtinti suvestinę (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Edge",
+    "title": "Įmonė išregistruota tarp ketvirčio ir suvestinės",
+    "preconditions": [
+      "GII išsiregistravo Q1 viduryje"
+    ],
+    "steps": [
+      "Atidaryti Q1 suvestinę po išregistravimo"
+    ],
+    "expected": [
+      "Sistema vis tiek leidžia patvirtinti istorinę suvestinę"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 130
+  },
+  {
+    "tc_id": "TC-0168",
+    "sub_id": "T1",
+    "process_id": "GII-2_8_1",
+    "process_num": "2.8.1",
+    "process_title": "Nauja metinė ataskaita (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Sukurti metinę ataskaitą",
+    "preconditions": [
+      "Visi 4 ketv. suvestinės patvirtintos"
+    ],
+    "steps": [
+      "'Metinės ataskaitos' → 'Nauja'",
+      "Pasirinkti metus",
+      "Sukurti"
+    ],
+    "expected": [
+      "Juodraštis sukurtas; duomenys užpildyti iš suvestinių"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 130
+  },
+  {
+    "tc_id": "TC-0169",
+    "sub_id": "T2",
+    "process_id": "GII-2_8_1",
+    "process_num": "2.8.1",
+    "process_title": "Nauja metinė ataskaita (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Negative",
+    "title": "Trūksta ketvirčio suvestinės",
+    "preconditions": [
+      "Q3 nepatvirtintas"
+    ],
+    "steps": [
+      "Bandyti sukurti metinę ataskaitą"
+    ],
+    "expected": [
+      "Sistema atmeta; nurodo trūkstamus ketvirčius"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 130
+  },
+  {
+    "tc_id": "TC-0170",
+    "sub_id": "T3",
+    "process_id": "GII-2_8_1",
+    "process_num": "2.8.1",
+    "process_title": "Nauja metinė ataskaita (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Edge",
+    "title": "Tabako filtrų — tik metinė be ketvirčio suvestinių",
+    "preconditions": [
+      "Aktyvi tabako filtrų registracija"
+    ],
+    "steps": [
+      "Sukurti metinę ataskaitą"
+    ],
+    "expected": [
+      "Sistema leidžia (tabako filtrai turi tik metinį režimą)"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 130
+  },
+  {
+    "tc_id": "TC-0171",
+    "sub_id": "T1",
+    "process_id": "GII-2_8_2",
+    "process_num": "2.8.2",
+    "process_title": "Metinės ataskaitos teikimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Pateikti juodraštį",
+    "preconditions": [
+      "Ataskaita 'Juodraštis'",
+      "Privalomi laukai pilni"
+    ],
+    "steps": [
+      "'Teikti'"
+    ],
+    "expected": [
+      "Būsena 'Pateikta'"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 135
+  },
+  {
+    "tc_id": "TC-0172",
+    "sub_id": "T2",
+    "process_id": "GII-2_8_2",
+    "process_num": "2.8.2",
+    "process_title": "Metinės ataskaitos teikimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Negative",
+    "title": "Pateikimas su nepilnais duomenimis",
+    "preconditions": [
+      "Trūksta privalomo lauko"
+    ],
+    "steps": [
+      "'Teikti'"
+    ],
+    "expected": [
+      "Sistema atmeta su trūkumų sąrašu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 135
+  },
+  {
+    "tc_id": "TC-0173",
+    "sub_id": "T3",
+    "process_id": "GII-2_8_2",
+    "process_num": "2.8.2",
+    "process_title": "Metinės ataskaitos teikimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Edge",
+    "title": "Teikimas po termino",
+    "preconditions": [
+      "Įstatyminis terminas pasibaigęs"
+    ],
+    "steps": [
+      "Teikti"
+    ],
+    "expected": [
+      "Sistema priima, bet pažymi vėlavimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 135
+  },
+  {
+    "tc_id": "TC-0174",
+    "sub_id": "T1",
+    "process_id": "GII-2_8_3",
+    "process_num": "2.8.3",
+    "process_title": "Nepriimta metinė ataskaita (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "AAA grąžina su pastabomis",
+    "preconditions": [
+      "Ataskaita 'Pateikta'"
+    ],
+    "steps": [
+      "AAA pažymi 'Nepriimta' su komentaru"
+    ],
+    "expected": [
+      "GII gauna notifikaciją; ataskaita grįžta į 'Tikslinimui'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 137
+  },
+  {
+    "tc_id": "TC-0175",
+    "sub_id": "T2",
+    "process_id": "GII-2_8_3",
+    "process_num": "2.8.3",
+    "process_title": "Nepriimta metinė ataskaita (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Integration",
+    "title": "Daugkartinis grąžinimas",
+    "preconditions": [
+      "Ataskaita grąžinta 2 kartus"
+    ],
+    "steps": [
+      "Atlikti tikslinimus ir vėl pateikti"
+    ],
+    "expected": [
+      "Visa istorija matoma; kiekviena iteracija turi įrašą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 137
+  },
+  {
+    "tc_id": "TC-0176",
+    "sub_id": "T1",
+    "process_id": "GII-2_8_4",
+    "process_num": "2.8.4",
+    "process_title": "Metinės ataskaitos tikslinimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Positive",
+    "title": "Tikslinti priimtą ataskaitą",
+    "preconditions": [
+      "Ataskaita 'Priimta'"
+    ],
+    "steps": [
+      "'Tikslinti'",
+      "Atlikti pakeitimus",
+      "Pateikti"
+    ],
+    "expected": [
+      "Sukurta nauja versija; istorija išlieka"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 138
+  },
+  {
+    "tc_id": "TC-0177",
+    "sub_id": "T2",
+    "process_id": "GII-2_8_4",
+    "process_num": "2.8.4",
+    "process_title": "Metinės ataskaitos tikslinimas (gaminiai)",
+    "srautas": "ALL_PRODUCTS",
+    "srautas_name": "ALL_PRODUCTS",
+    "type": "Integration",
+    "title": "Tikslinimas dėl licencijuotos organizacijos duomenų atnaujinimo",
+    "preconditions": [
+      "Organizacija pakeitė savo srauto duomenis"
+    ],
+    "steps": [
+      "Inicijuoti tikslinimą"
+    ],
+    "expected": [
+      "Sistema susinchronizuoja organizacijos pateiktus duomenis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 138
+  },
+  {
+    "tc_id": "TC-0178",
+    "sub_id": "T1",
+    "process_id": "GII-2_9_1_1",
+    "process_num": "2.9.1.1",
+    "process_title": "Registracija (tabako filtrai)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Positive",
+    "title": "Sėkminga GIIS registracija su individualia atsakomybe",
+    "preconditions": [
+      "Įmonė užregistruota GPAIS",
+      "Vartotojas turi GII teises"
+    ],
+    "steps": [
+      "Atidaryti 'Registruotis GII sąvade'",
+      "Pasirinkti srautą",
+      "Užpildyti privalomus laukus",
+      "Pasirinkti 'Individualiai'",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Paraiška būsenoje 'Pateikta'",
+      "Vartotojas gauna patvirtinimą el. paštu"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 141
+  },
+  {
+    "tc_id": "TC-0179",
+    "sub_id": "T2",
+    "process_id": "GII-2_9_1_1",
+    "process_num": "2.9.1.1",
+    "process_title": "Registracija (tabako filtrai)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Positive",
+    "title": "Registracija kolektyviai su licencijuota organizacija",
+    "preconditions": [
+      "Licencijuota organizacija savo paskyroje patvirtino sutartį"
+    ],
+    "steps": [
+      "Pasirinkti srautą",
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją",
+      "Nurodyti laikotarpio pradžią (= sutarties galiojimo data)",
+      "Pateikti"
+    ],
+    "expected": [
+      "Paraiška sukurta su tikslia organizacijos sąsaja"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 141
+  },
+  {
+    "tc_id": "TC-0180",
+    "sub_id": "T3",
+    "process_id": "GII-2_9_1_1",
+    "process_num": "2.9.1.1",
+    "process_title": "Registracija (tabako filtrai)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Negative",
+    "title": "Privalomi laukai neužpildyti",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą",
+      "Palikti privalomus laukus tuščius",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Sistema rodo aiškų validacijos klaidos pranešimą",
+      "Paraiška nesukurta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 141
+  },
+  {
+    "tc_id": "TC-0181",
+    "sub_id": "T4",
+    "process_id": "GII-2_9_1_1",
+    "process_num": "2.9.1.1",
+    "process_title": "Registracija (tabako filtrai)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Negative",
+    "title": "Persidengiantys atsakomybės būdų laikotarpiai",
+    "preconditions": [
+      "Egzistuoja ankstesnis aktyvus atsakomybės įrašas"
+    ],
+    "steps": [
+      "Pridėti naują būdą su 'nuo' data ankstesnio būdo laikotarpyje"
+    ],
+    "expected": [
+      "Sistema atmeta su pranešimu apie laikotarpių persidengimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 141
+  },
+  {
+    "tc_id": "TC-0182",
+    "sub_id": "T5",
+    "process_id": "GII-2_9_1_1",
+    "process_num": "2.9.1.1",
+    "process_title": "Registracija (tabako filtrai)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Edge",
+    "title": "Fizinis asmuo — privalomas veiklą liudijantis dokumentas",
+    "preconditions": [
+      "Vartotojas — fizinis asmuo"
+    ],
+    "steps": [
+      "Pradėti registraciją",
+      "Stebėti, ar pasirodo dokumento tipo ir numerio laukai",
+      "Pasirinkti 'Verslo liudijimas'",
+      "Įrašyti numerį"
+    ],
+    "expected": [
+      "Forma reikalauja dokumento; be jo registracija negalima"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 141
+  },
+  {
+    "tc_id": "TC-0183",
+    "sub_id": "T6",
+    "process_id": "GII-2_9_1_1",
+    "process_num": "2.9.1.1",
+    "process_title": "Registracija (tabako filtrai)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Edge",
+    "title": "Datos 'nuo' lygi tiekimo rinkai datai",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Nurodyti 'Pradėta tiekti rinkai nuo' = einamoji data",
+      "Užbaigti registraciją"
+    ],
+    "expected": [
+      "Registracija priimta — taisyklės leidžia ne vėliau kaip 1 d. po pirmo tiekimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 141
+  },
+  {
+    "tc_id": "TC-0184",
+    "sub_id": "T7",
+    "process_id": "GII-2_9_1_1",
+    "process_num": "2.9.1.1",
+    "process_title": "Registracija (tabako filtrai)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Edge",
+    "title": "Licencijuotos organizacijos sąrašas tuščias",
+    "preconditions": [
+      "Organizacija dar nepatvirtino sutarties savo paskyroje"
+    ],
+    "steps": [
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją iš sąrašo"
+    ],
+    "expected": [
+      "Sąrašas tuščias arba reikiamos organizacijos nėra; sistema nukreipia susisiekti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 141
+  },
+  {
+    "tc_id": "TC-0185",
+    "sub_id": "T8",
+    "process_id": "GII-2_9_1_1",
+    "process_num": "2.9.1.1",
+    "process_title": "Registracija (tabako filtrai)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Permission",
+    "title": "Vartotojas be GII teisės",
+    "preconditions": [
+      "Vartotojui priskirtas tik 'Peržiūra' vaidmuo"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Veiksmas neprieinamas; UI mygtukai paslėpti arba sistema grąžina 'Neturite teisės'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 141
+  },
+  {
+    "tc_id": "TC-0186",
+    "sub_id": "T9",
+    "process_id": "GII-2_9_1_1",
+    "process_num": "2.9.1.1",
+    "process_title": "Registracija (tabako filtrai)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Integration",
+    "title": "Duomenys iš įmonės profilio užpildomi automatiškai",
+    "preconditions": [
+      "Įmonės GPAIS profilis užpildytas"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą"
+    ],
+    "expected": [
+      "Ryšio duomenys užpildyti pagal profilį; juos galima redaguoti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 141
+  },
+  {
+    "tc_id": "TC-0187",
+    "sub_id": "T1",
+    "process_id": "GII-2_9_1_2",
+    "process_num": "2.9.1.2",
+    "process_title": "Duomenų GIIS koregavimas (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Positive",
+    "title": "Pakeisti atsakingo asmens el. paštą",
+    "preconditions": [
+      "Aktyvi registracija"
+    ],
+    "steps": [
+      "Atidaryti registraciją",
+      "Koreguoti el. paštą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Naujas el. paštas naudojamas notifikacijoms nuo to momento"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 144
+  },
+  {
+    "tc_id": "TC-0188",
+    "sub_id": "T2",
+    "process_id": "GII-2_9_1_2",
+    "process_num": "2.9.1.2",
+    "process_title": "Duomenų GIIS koregavimas (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Positive",
+    "title": "Užbaigti atsakomybės būdą su 'iki' data",
+    "preconditions": [
+      "Aktyvus atsakomybės įrašas be 'iki'"
+    ],
+    "steps": [
+      "Koreguoti",
+      "Įrašyti 'iki' datą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Buvęs įrašas užbaigtas; galima sukurti naują būdą be persidengimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 144
+  },
+  {
+    "tc_id": "TC-0189",
+    "sub_id": "T3",
+    "process_id": "GII-2_9_1_2",
+    "process_num": "2.9.1.2",
+    "process_title": "Duomenų GIIS koregavimas (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Negative",
+    "title": "Pakeitimas atgaline data, kuri pažeidžia istoriją",
+    "preconditions": [
+      "Egzistuoja ankstesnis laikotarpis su 'iki'"
+    ],
+    "steps": [
+      "Bandyti pakeisti 'nuo' datą į ankstesnę nei istorijos pabaiga"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja patvirtinti su perspėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 144
+  },
+  {
+    "tc_id": "TC-0190",
+    "sub_id": "T4",
+    "process_id": "GII-2_9_1_2",
+    "process_num": "2.9.1.2",
+    "process_title": "Duomenų GIIS koregavimas (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Edge",
+    "title": "Koregavimas po ketvirčio suvestinės",
+    "preconditions": [
+      "Patvirtinta ketvirčio suvestinė už ankstesnį ketvirtį"
+    ],
+    "steps": [
+      "Atlikti koregavimą, paveikiantį to ketvirčio duomenis"
+    ],
+    "expected": [
+      "Sistema perspėja, kad gali reikėti perskaičiuoti suvestinę / tikslinti metinę ataskaitą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 144
+  },
+  {
+    "tc_id": "TC-0191",
+    "sub_id": "T1",
+    "process_id": "GII-2_9_1_3",
+    "process_num": "2.9.1.3",
+    "process_title": "Registracijos peržiūra (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Positive",
+    "title": "Peržiūrėti aktyvią ir istorinę registracijas",
+    "preconditions": [
+      "Yra bent vienas istorinis ir vienas aktyvus įrašas"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Matomi visi įrašai su 'nuo'/'iki' datomis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 147
+  },
+  {
+    "tc_id": "TC-0192",
+    "sub_id": "T2",
+    "process_id": "GII-2_9_1_3",
+    "process_num": "2.9.1.3",
+    "process_title": "Registracijos peržiūra (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Permission",
+    "title": "Trečiosios šalies prieiga",
+    "preconditions": [
+      "Vartotojas — kitos įmonės GII"
+    ],
+    "steps": [
+      "Bandyti pasiekti svetimą registraciją"
+    ],
+    "expected": [
+      "Prieiga uždrausta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 147
+  },
+  {
+    "tc_id": "TC-0193",
+    "sub_id": "T1",
+    "process_id": "GII-2_9_1_4",
+    "process_num": "2.9.1.4",
+    "process_title": "Veiklos stabdymas (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Positive",
+    "title": "Sustabdyti tabako filtrų veiklą",
+    "preconditions": [
+      "Aktyvi registracija"
+    ],
+    "steps": [
+      "'Stabdyti veiklą'",
+      "Nurodyti datą ir priežastį"
+    ],
+    "expected": [
+      "Veikla sustabdyta; negali būti naujų įrašų"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 149
+  },
+  {
+    "tc_id": "TC-0194",
+    "sub_id": "T2",
+    "process_id": "GII-2_9_1_4",
+    "process_num": "2.9.1.4",
+    "process_title": "Veiklos stabdymas (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Edge",
+    "title": "Sustabdymo data ankstesnė už paskutinį žurnalo įrašą",
+    "preconditions": [
+      "Žurnale įrašas datuojamas vėliau"
+    ],
+    "steps": [
+      "Bandyti sustabdyti į ankstesnę datą"
+    ],
+    "expected": [
+      "Sistema atmeta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 149
+  },
+  {
+    "tc_id": "TC-0195",
+    "sub_id": "T3",
+    "process_id": "GII-2_9_1_4",
+    "process_num": "2.9.1.4",
+    "process_title": "Veiklos stabdymas (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Edge",
+    "title": "Veiklos atnaujinimas",
+    "preconditions": [
+      "Veikla sustabdyta"
+    ],
+    "steps": [
+      "Pradėti atnaujinimo procedūrą"
+    ],
+    "expected": [
+      "Patikrinti — atstatomi senieji duomenys, ar reikalinga nauja registracija"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 149
+  },
+  {
+    "tc_id": "TC-0196",
+    "sub_id": "T1",
+    "process_id": "GII-2_9_2_1",
+    "process_num": "2.9.2.1",
+    "process_title": "Metinės ataskaitos kūrimas ir pateikimas (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Positive",
+    "title": "Sukurti metinę ataskaitą",
+    "preconditions": [
+      "Visi 4 ketv. suvestinės patvirtintos"
+    ],
+    "steps": [
+      "'Metinės ataskaitos' → 'Nauja'",
+      "Pasirinkti metus",
+      "Sukurti"
+    ],
+    "expected": [
+      "Juodraštis sukurtas; duomenys užpildyti iš suvestinių"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 151
+  },
+  {
+    "tc_id": "TC-0197",
+    "sub_id": "T2",
+    "process_id": "GII-2_9_2_1",
+    "process_num": "2.9.2.1",
+    "process_title": "Metinės ataskaitos kūrimas ir pateikimas (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Negative",
+    "title": "Trūksta ketvirčio suvestinės",
+    "preconditions": [
+      "Q3 nepatvirtintas"
+    ],
+    "steps": [
+      "Bandyti sukurti metinę ataskaitą"
+    ],
+    "expected": [
+      "Sistema atmeta; nurodo trūkstamus ketvirčius"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 151
+  },
+  {
+    "tc_id": "TC-0198",
+    "sub_id": "T3",
+    "process_id": "GII-2_9_2_1",
+    "process_num": "2.9.2.1",
+    "process_title": "Metinės ataskaitos kūrimas ir pateikimas (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Edge",
+    "title": "Tabako filtrų — tik metinė be ketvirčio suvestinių",
+    "preconditions": [
+      "Aktyvi tabako filtrų registracija"
+    ],
+    "steps": [
+      "Sukurti metinę ataskaitą"
+    ],
+    "expected": [
+      "Sistema leidžia (tabako filtrai turi tik metinį režimą)"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 151
+  },
+  {
+    "tc_id": "TC-0199",
+    "sub_id": "T1",
+    "process_id": "GII-2_9_2_2",
+    "process_num": "2.9.2.2",
+    "process_title": "Nepriimta metinė ataskaita (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Positive",
+    "title": "AAA grąžina su pastabomis",
+    "preconditions": [
+      "Ataskaita 'Pateikta'"
+    ],
+    "steps": [
+      "AAA pažymi 'Nepriimta' su komentaru"
+    ],
+    "expected": [
+      "GII gauna notifikaciją; ataskaita grįžta į 'Tikslinimui'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 157
+  },
+  {
+    "tc_id": "TC-0200",
+    "sub_id": "T2",
+    "process_id": "GII-2_9_2_2",
+    "process_num": "2.9.2.2",
+    "process_title": "Nepriimta metinė ataskaita (tabako)",
+    "srautas": "TF",
+    "srautas_name": "Tabako gaminių filtrai",
+    "type": "Integration",
+    "title": "Daugkartinis grąžinimas",
+    "preconditions": [
+      "Ataskaita grąžinta 2 kartus"
+    ],
+    "steps": [
+      "Atlikti tikslinimus ir vėl pateikti"
+    ],
+    "expected": [
+      "Visa istorija matoma; kiekviena iteracija turi įrašą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 157
+  },
+  {
+    "tc_id": "TC-0201",
+    "sub_id": "T1",
+    "process_id": "GII-2_10_1",
+    "process_num": "2.10.1",
+    "process_title": "Registracija GIIS (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Positive",
+    "title": "Sėkminga GIIS registracija su individualia atsakomybe",
+    "preconditions": [
+      "Įmonė užregistruota GPAIS",
+      "Vartotojas turi GII teises"
+    ],
+    "steps": [
+      "Atidaryti 'Registruotis GII sąvade'",
+      "Pasirinkti srautą",
+      "Užpildyti privalomus laukus",
+      "Pasirinkti 'Individualiai'",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Paraiška būsenoje 'Pateikta'",
+      "Vartotojas gauna patvirtinimą el. paštu"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 158
+  },
+  {
+    "tc_id": "TC-0202",
+    "sub_id": "T2",
+    "process_id": "GII-2_10_1",
+    "process_num": "2.10.1",
+    "process_title": "Registracija GIIS (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Positive",
+    "title": "Registracija kolektyviai su licencijuota organizacija",
+    "preconditions": [
+      "Licencijuota organizacija savo paskyroje patvirtino sutartį"
+    ],
+    "steps": [
+      "Pasirinkti srautą",
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją",
+      "Nurodyti laikotarpio pradžią (= sutarties galiojimo data)",
+      "Pateikti"
+    ],
+    "expected": [
+      "Paraiška sukurta su tikslia organizacijos sąsaja"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 158
+  },
+  {
+    "tc_id": "TC-0203",
+    "sub_id": "T3",
+    "process_id": "GII-2_10_1",
+    "process_num": "2.10.1",
+    "process_title": "Registracija GIIS (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Negative",
+    "title": "Privalomi laukai neužpildyti",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą",
+      "Palikti privalomus laukus tuščius",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Sistema rodo aiškų validacijos klaidos pranešimą",
+      "Paraiška nesukurta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 158
+  },
+  {
+    "tc_id": "TC-0204",
+    "sub_id": "T4",
+    "process_id": "GII-2_10_1",
+    "process_num": "2.10.1",
+    "process_title": "Registracija GIIS (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Negative",
+    "title": "Persidengiantys atsakomybės būdų laikotarpiai",
+    "preconditions": [
+      "Egzistuoja ankstesnis aktyvus atsakomybės įrašas"
+    ],
+    "steps": [
+      "Pridėti naują būdą su 'nuo' data ankstesnio būdo laikotarpyje"
+    ],
+    "expected": [
+      "Sistema atmeta su pranešimu apie laikotarpių persidengimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 158
+  },
+  {
+    "tc_id": "TC-0205",
+    "sub_id": "T5",
+    "process_id": "GII-2_10_1",
+    "process_num": "2.10.1",
+    "process_title": "Registracija GIIS (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Edge",
+    "title": "Fizinis asmuo — privalomas veiklą liudijantis dokumentas",
+    "preconditions": [
+      "Vartotojas — fizinis asmuo"
+    ],
+    "steps": [
+      "Pradėti registraciją",
+      "Stebėti, ar pasirodo dokumento tipo ir numerio laukai",
+      "Pasirinkti 'Verslo liudijimas'",
+      "Įrašyti numerį"
+    ],
+    "expected": [
+      "Forma reikalauja dokumento; be jo registracija negalima"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 158
+  },
+  {
+    "tc_id": "TC-0206",
+    "sub_id": "T6",
+    "process_id": "GII-2_10_1",
+    "process_num": "2.10.1",
+    "process_title": "Registracija GIIS (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Edge",
+    "title": "Datos 'nuo' lygi tiekimo rinkai datai",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Nurodyti 'Pradėta tiekti rinkai nuo' = einamoji data",
+      "Užbaigti registraciją"
+    ],
+    "expected": [
+      "Registracija priimta — taisyklės leidžia ne vėliau kaip 1 d. po pirmo tiekimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 158
+  },
+  {
+    "tc_id": "TC-0207",
+    "sub_id": "T7",
+    "process_id": "GII-2_10_1",
+    "process_num": "2.10.1",
+    "process_title": "Registracija GIIS (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Edge",
+    "title": "Licencijuotos organizacijos sąrašas tuščias",
+    "preconditions": [
+      "Organizacija dar nepatvirtino sutarties savo paskyroje"
+    ],
+    "steps": [
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją iš sąrašo"
+    ],
+    "expected": [
+      "Sąrašas tuščias arba reikiamos organizacijos nėra; sistema nukreipia susisiekti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 158
+  },
+  {
+    "tc_id": "TC-0208",
+    "sub_id": "T8",
+    "process_id": "GII-2_10_1",
+    "process_num": "2.10.1",
+    "process_title": "Registracija GIIS (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Permission",
+    "title": "Vartotojas be GII teisės",
+    "preconditions": [
+      "Vartotojui priskirtas tik 'Peržiūra' vaidmuo"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Veiksmas neprieinamas; UI mygtukai paslėpti arba sistema grąžina 'Neturite teisės'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 158
+  },
+  {
+    "tc_id": "TC-0209",
+    "sub_id": "T9",
+    "process_id": "GII-2_10_1",
+    "process_num": "2.10.1",
+    "process_title": "Registracija GIIS (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Integration",
+    "title": "Duomenys iš įmonės profilio užpildomi automatiškai",
+    "preconditions": [
+      "Įmonės GPAIS profilis užpildytas"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą"
+    ],
+    "expected": [
+      "Ryšio duomenys užpildyti pagal profilį; juos galima redaguoti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 158
+  },
+  {
+    "tc_id": "TC-0210",
+    "sub_id": "T1",
+    "process_id": "GII-2_10_1_1",
+    "process_num": "2.10.1.1",
+    "process_title": "Duomenų GIIS koregavimas (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Positive",
+    "title": "Pakeisti atsakingo asmens el. paštą",
+    "preconditions": [
+      "Aktyvi registracija"
+    ],
+    "steps": [
+      "Atidaryti registraciją",
+      "Koreguoti el. paštą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Naujas el. paštas naudojamas notifikacijoms nuo to momento"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 164
+  },
+  {
+    "tc_id": "TC-0211",
+    "sub_id": "T2",
+    "process_id": "GII-2_10_1_1",
+    "process_num": "2.10.1.1",
+    "process_title": "Duomenų GIIS koregavimas (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Positive",
+    "title": "Užbaigti atsakomybės būdą su 'iki' data",
+    "preconditions": [
+      "Aktyvus atsakomybės įrašas be 'iki'"
+    ],
+    "steps": [
+      "Koreguoti",
+      "Įrašyti 'iki' datą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Buvęs įrašas užbaigtas; galima sukurti naują būdą be persidengimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 164
+  },
+  {
+    "tc_id": "TC-0212",
+    "sub_id": "T3",
+    "process_id": "GII-2_10_1_1",
+    "process_num": "2.10.1.1",
+    "process_title": "Duomenų GIIS koregavimas (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Negative",
+    "title": "Pakeitimas atgaline data, kuri pažeidžia istoriją",
+    "preconditions": [
+      "Egzistuoja ankstesnis laikotarpis su 'iki'"
+    ],
+    "steps": [
+      "Bandyti pakeisti 'nuo' datą į ankstesnę nei istorijos pabaiga"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja patvirtinti su perspėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 164
+  },
+  {
+    "tc_id": "TC-0213",
+    "sub_id": "T4",
+    "process_id": "GII-2_10_1_1",
+    "process_num": "2.10.1.1",
+    "process_title": "Duomenų GIIS koregavimas (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Edge",
+    "title": "Koregavimas po ketvirčio suvestinės",
+    "preconditions": [
+      "Patvirtinta ketvirčio suvestinė už ankstesnį ketvirtį"
+    ],
+    "steps": [
+      "Atlikti koregavimą, paveikiantį to ketvirčio duomenis"
+    ],
+    "expected": [
+      "Sistema perspėja, kad gali reikėti perskaičiuoti suvestinę / tikslinti metinę ataskaitą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 164
+  },
+  {
+    "tc_id": "TC-0214",
+    "sub_id": "T1",
+    "process_id": "GII-2_10_2",
+    "process_num": "2.10.2",
+    "process_title": "Drėgnųjų servetėlių srauto registracija GPAIS",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Positive",
+    "title": "Baterijų srauto registracija nuo 2025-08-11",
+    "preconditions": [
+      "Bendroji baterijų GIIS registracija atlikta"
+    ],
+    "steps": [
+      "Atidaryti 'Baterijų srauto registracija'",
+      "Pradžios data = 2025-08-11",
+      "Užpildyti kategorijas ir kiekius",
+      "Pateikti"
+    ],
+    "expected": [
+      "Srauto registracija aktyvi; galima pildyti žurnalą"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 167
+  },
+  {
+    "tc_id": "TC-0215",
+    "sub_id": "T2",
+    "process_id": "GII-2_10_2",
+    "process_num": "2.10.2",
+    "process_title": "Drėgnųjų servetėlių srauto registracija GPAIS",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Negative",
+    "title": "Pradžios data ankstesnė nei 2025-08-11 (baterijų atveju)",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Nurodyti datą 2025-08-10",
+      "Pateikti"
+    ],
+    "expected": [
+      "Sistema atmeta; pradžios data validuojama"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 167
+  },
+  {
+    "tc_id": "TC-0216",
+    "sub_id": "T3",
+    "process_id": "GII-2_10_2",
+    "process_num": "2.10.2",
+    "process_title": "Drėgnųjų servetėlių srauto registracija GPAIS",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Edge",
+    "title": "Drėgnųjų servetėlių srautas su mišriu plastiko ir bio turiniu",
+    "preconditions": [
+      "Bendroji servetėlių registracija atlikta"
+    ],
+    "steps": [
+      "Užregistruoti srautą su tinkama kategorija"
+    ],
+    "expected": [
+      "Tinkamai pažymimas SUP direktyvos taikymas"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 167
+  },
+  {
+    "tc_id": "TC-0217",
+    "sub_id": "T1",
+    "process_id": "GII-2_10_2_1",
+    "process_num": "2.10.2.1",
+    "process_title": "Duomenų GIIS koregavimas (drėgnosios servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Positive",
+    "title": "Pakeisti atsakingo asmens el. paštą",
+    "preconditions": [
+      "Aktyvi registracija"
+    ],
+    "steps": [
+      "Atidaryti registraciją",
+      "Koreguoti el. paštą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Naujas el. paštas naudojamas notifikacijoms nuo to momento"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 171
+  },
+  {
+    "tc_id": "TC-0218",
+    "sub_id": "T2",
+    "process_id": "GII-2_10_2_1",
+    "process_num": "2.10.2.1",
+    "process_title": "Duomenų GIIS koregavimas (drėgnosios servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Positive",
+    "title": "Užbaigti atsakomybės būdą su 'iki' data",
+    "preconditions": [
+      "Aktyvus atsakomybės įrašas be 'iki'"
+    ],
+    "steps": [
+      "Koreguoti",
+      "Įrašyti 'iki' datą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Buvęs įrašas užbaigtas; galima sukurti naują būdą be persidengimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 171
+  },
+  {
+    "tc_id": "TC-0219",
+    "sub_id": "T3",
+    "process_id": "GII-2_10_2_1",
+    "process_num": "2.10.2.1",
+    "process_title": "Duomenų GIIS koregavimas (drėgnosios servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Negative",
+    "title": "Pakeitimas atgaline data, kuri pažeidžia istoriją",
+    "preconditions": [
+      "Egzistuoja ankstesnis laikotarpis su 'iki'"
+    ],
+    "steps": [
+      "Bandyti pakeisti 'nuo' datą į ankstesnę nei istorijos pabaiga"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja patvirtinti su perspėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 171
+  },
+  {
+    "tc_id": "TC-0220",
+    "sub_id": "T4",
+    "process_id": "GII-2_10_2_1",
+    "process_num": "2.10.2.1",
+    "process_title": "Duomenų GIIS koregavimas (drėgnosios servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Edge",
+    "title": "Koregavimas po ketvirčio suvestinės",
+    "preconditions": [
+      "Patvirtinta ketvirčio suvestinė už ankstesnį ketvirtį"
+    ],
+    "steps": [
+      "Atlikti koregavimą, paveikiantį to ketvirčio duomenis"
+    ],
+    "expected": [
+      "Sistema perspėja, kad gali reikėti perskaičiuoti suvestinę / tikslinti metinę ataskaitą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 171
+  },
+  {
+    "tc_id": "TC-0221",
+    "sub_id": "T1",
+    "process_id": "GII-2_10_2_2",
+    "process_num": "2.10.2.2",
+    "process_title": "Metinės ataskaitos kūrimas ir pateikimas (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Positive",
+    "title": "Sukurti metinę ataskaitą",
+    "preconditions": [
+      "Visi 4 ketv. suvestinės patvirtintos"
+    ],
+    "steps": [
+      "'Metinės ataskaitos' → 'Nauja'",
+      "Pasirinkti metus",
+      "Sukurti"
+    ],
+    "expected": [
+      "Juodraštis sukurtas; duomenys užpildyti iš suvestinių"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 173
+  },
+  {
+    "tc_id": "TC-0222",
+    "sub_id": "T2",
+    "process_id": "GII-2_10_2_2",
+    "process_num": "2.10.2.2",
+    "process_title": "Metinės ataskaitos kūrimas ir pateikimas (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Negative",
+    "title": "Trūksta ketvirčio suvestinės",
+    "preconditions": [
+      "Q3 nepatvirtintas"
+    ],
+    "steps": [
+      "Bandyti sukurti metinę ataskaitą"
+    ],
+    "expected": [
+      "Sistema atmeta; nurodo trūkstamus ketvirčius"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 173
+  },
+  {
+    "tc_id": "TC-0223",
+    "sub_id": "T3",
+    "process_id": "GII-2_10_2_2",
+    "process_num": "2.10.2.2",
+    "process_title": "Metinės ataskaitos kūrimas ir pateikimas (servetėlės)",
+    "srautas": "SV",
+    "srautas_name": "Drėgnosios servetėlės ir oro balionėliai",
+    "type": "Edge",
+    "title": "Tabako filtrų — tik metinė be ketvirčio suvestinių",
+    "preconditions": [
+      "Aktyvi tabako filtrų registracija"
+    ],
+    "steps": [
+      "Sukurti metinę ataskaitą"
+    ],
+    "expected": [
+      "Sistema leidžia (tabako filtrai turi tik metinį režimą)"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 173
+  },
+  {
+    "tc_id": "TC-0224",
+    "sub_id": "T1",
+    "process_id": "GII-3_1_1",
+    "process_num": "3.1.1",
+    "process_title": "Registracija (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Sėkminga GIIS registracija su individualia atsakomybe",
+    "preconditions": [
+      "Įmonė užregistruota GPAIS",
+      "Vartotojas turi GII teises"
+    ],
+    "steps": [
+      "Atidaryti 'Registruotis GII sąvade'",
+      "Pasirinkti srautą",
+      "Užpildyti privalomus laukus",
+      "Pasirinkti 'Individualiai'",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Paraiška būsenoje 'Pateikta'",
+      "Vartotojas gauna patvirtinimą el. paštu"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 177
+  },
+  {
+    "tc_id": "TC-0225",
+    "sub_id": "T2",
+    "process_id": "GII-3_1_1",
+    "process_num": "3.1.1",
+    "process_title": "Registracija (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Registracija kolektyviai su licencijuota organizacija",
+    "preconditions": [
+      "Licencijuota organizacija savo paskyroje patvirtino sutartį"
+    ],
+    "steps": [
+      "Pasirinkti srautą",
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją",
+      "Nurodyti laikotarpio pradžią (= sutarties galiojimo data)",
+      "Pateikti"
+    ],
+    "expected": [
+      "Paraiška sukurta su tikslia organizacijos sąsaja"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 177
+  },
+  {
+    "tc_id": "TC-0226",
+    "sub_id": "T3",
+    "process_id": "GII-3_1_1",
+    "process_num": "3.1.1",
+    "process_title": "Registracija (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Privalomi laukai neužpildyti",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą",
+      "Palikti privalomus laukus tuščius",
+      "Spausti 'Teikti prašymą'"
+    ],
+    "expected": [
+      "Sistema rodo aiškų validacijos klaidos pranešimą",
+      "Paraiška nesukurta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 177
+  },
+  {
+    "tc_id": "TC-0227",
+    "sub_id": "T4",
+    "process_id": "GII-3_1_1",
+    "process_num": "3.1.1",
+    "process_title": "Registracija (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Persidengiantys atsakomybės būdų laikotarpiai",
+    "preconditions": [
+      "Egzistuoja ankstesnis aktyvus atsakomybės įrašas"
+    ],
+    "steps": [
+      "Pridėti naują būdą su 'nuo' data ankstesnio būdo laikotarpyje"
+    ],
+    "expected": [
+      "Sistema atmeta su pranešimu apie laikotarpių persidengimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 177
+  },
+  {
+    "tc_id": "TC-0228",
+    "sub_id": "T5",
+    "process_id": "GII-3_1_1",
+    "process_num": "3.1.1",
+    "process_title": "Registracija (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Fizinis asmuo — privalomas veiklą liudijantis dokumentas",
+    "preconditions": [
+      "Vartotojas — fizinis asmuo"
+    ],
+    "steps": [
+      "Pradėti registraciją",
+      "Stebėti, ar pasirodo dokumento tipo ir numerio laukai",
+      "Pasirinkti 'Verslo liudijimas'",
+      "Įrašyti numerį"
+    ],
+    "expected": [
+      "Forma reikalauja dokumento; be jo registracija negalima"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 177
+  },
+  {
+    "tc_id": "TC-0229",
+    "sub_id": "T6",
+    "process_id": "GII-3_1_1",
+    "process_num": "3.1.1",
+    "process_title": "Registracija (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Datos 'nuo' lygi tiekimo rinkai datai",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Nurodyti 'Pradėta tiekti rinkai nuo' = einamoji data",
+      "Užbaigti registraciją"
+    ],
+    "expected": [
+      "Registracija priimta — taisyklės leidžia ne vėliau kaip 1 d. po pirmo tiekimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 177
+  },
+  {
+    "tc_id": "TC-0230",
+    "sub_id": "T7",
+    "process_id": "GII-3_1_1",
+    "process_num": "3.1.1",
+    "process_title": "Registracija (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Licencijuotos organizacijos sąrašas tuščias",
+    "preconditions": [
+      "Organizacija dar nepatvirtino sutarties savo paskyroje"
+    ],
+    "steps": [
+      "Atsakomybės būdas → 'Kolektyviai'",
+      "Pasirinkti organizaciją iš sąrašo"
+    ],
+    "expected": [
+      "Sąrašas tuščias arba reikiamos organizacijos nėra; sistema nukreipia susisiekti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 177
+  },
+  {
+    "tc_id": "TC-0231",
+    "sub_id": "T8",
+    "process_id": "GII-3_1_1",
+    "process_num": "3.1.1",
+    "process_title": "Registracija (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Permission",
+    "title": "Vartotojas be GII teisės",
+    "preconditions": [
+      "Vartotojui priskirtas tik 'Peržiūra' vaidmuo"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Veiksmas neprieinamas; UI mygtukai paslėpti arba sistema grąžina 'Neturite teisės'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 177
+  },
+  {
+    "tc_id": "TC-0232",
+    "sub_id": "T9",
+    "process_id": "GII-3_1_1",
+    "process_num": "3.1.1",
+    "process_title": "Registracija (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Integration",
+    "title": "Duomenys iš įmonės profilio užpildomi automatiškai",
+    "preconditions": [
+      "Įmonės GPAIS profilis užpildytas"
+    ],
+    "steps": [
+      "Atidaryti registracijos formą"
+    ],
+    "expected": [
+      "Ryšio duomenys užpildyti pagal profilį; juos galima redaguoti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 177
+  },
+  {
+    "tc_id": "TC-0233",
+    "sub_id": "T1",
+    "process_id": "GII-3_1_2",
+    "process_num": "3.1.2",
+    "process_title": "Duomenų GIIS koregavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Pakeisti atsakingo asmens el. paštą",
+    "preconditions": [
+      "Aktyvi registracija"
+    ],
+    "steps": [
+      "Atidaryti registraciją",
+      "Koreguoti el. paštą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Naujas el. paštas naudojamas notifikacijoms nuo to momento"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 185
+  },
+  {
+    "tc_id": "TC-0234",
+    "sub_id": "T2",
+    "process_id": "GII-3_1_2",
+    "process_num": "3.1.2",
+    "process_title": "Duomenų GIIS koregavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Užbaigti atsakomybės būdą su 'iki' data",
+    "preconditions": [
+      "Aktyvus atsakomybės įrašas be 'iki'"
+    ],
+    "steps": [
+      "Koreguoti",
+      "Įrašyti 'iki' datą",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Buvęs įrašas užbaigtas; galima sukurti naują būdą be persidengimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 185
+  },
+  {
+    "tc_id": "TC-0235",
+    "sub_id": "T3",
+    "process_id": "GII-3_1_2",
+    "process_num": "3.1.2",
+    "process_title": "Duomenų GIIS koregavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Pakeitimas atgaline data, kuri pažeidžia istoriją",
+    "preconditions": [
+      "Egzistuoja ankstesnis laikotarpis su 'iki'"
+    ],
+    "steps": [
+      "Bandyti pakeisti 'nuo' datą į ankstesnę nei istorijos pabaiga"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja patvirtinti su perspėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 185
+  },
+  {
+    "tc_id": "TC-0236",
+    "sub_id": "T4",
+    "process_id": "GII-3_1_2",
+    "process_num": "3.1.2",
+    "process_title": "Duomenų GIIS koregavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Koregavimas po ketvirčio suvestinės",
+    "preconditions": [
+      "Patvirtinta ketvirčio suvestinė už ankstesnį ketvirtį"
+    ],
+    "steps": [
+      "Atlikti koregavimą, paveikiantį to ketvirčio duomenis"
+    ],
+    "expected": [
+      "Sistema perspėja, kad gali reikėti perskaičiuoti suvestinę / tikslinti metinę ataskaitą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 185
+  },
+  {
+    "tc_id": "TC-0237",
+    "sub_id": "T1",
+    "process_id": "GII-3_1_3",
+    "process_num": "3.1.3",
+    "process_title": "Registracijos duomenų peržiūra (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Peržiūrėti aktyvią ir istorinę registracijas",
+    "preconditions": [
+      "Yra bent vienas istorinis ir vienas aktyvus įrašas"
+    ],
+    "steps": [
+      "Atidaryti registracijos kortelę"
+    ],
+    "expected": [
+      "Matomi visi įrašai su 'nuo'/'iki' datomis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 188
+  },
+  {
+    "tc_id": "TC-0238",
+    "sub_id": "T2",
+    "process_id": "GII-3_1_3",
+    "process_num": "3.1.3",
+    "process_title": "Registracijos duomenų peržiūra (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Permission",
+    "title": "Trečiosios šalies prieiga",
+    "preconditions": [
+      "Vartotojas — kitos įmonės GII"
+    ],
+    "steps": [
+      "Bandyti pasiekti svetimą registraciją"
+    ],
+    "expected": [
+      "Prieiga uždrausta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 188
+  },
+  {
+    "tc_id": "TC-0239",
+    "sub_id": "T1",
+    "process_id": "GII-3_2",
+    "process_num": "3.2",
+    "process_title": "Prekinių vienetų sąrašas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Atidaryti tuščią sąrašą po pirmos registracijos",
+    "preconditions": [
+      "Naujai užregistruotas srautas"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "Sąrašas tuščias; rodomas pranešimas 'įrašų nėra'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 190
+  },
+  {
+    "tc_id": "TC-0240",
+    "sub_id": "T2",
+    "process_id": "GII-3_2",
+    "process_num": "3.2",
+    "process_title": "Prekinių vienetų sąrašas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Filtravimas pagal tipą ir datą",
+    "preconditions": [
+      "Sąraše ≥ 10 įrašų skirtingais tipais"
+    ],
+    "steps": [
+      "Pritaikyti filtrą 'tipas = Padangos', 'data nuo'"
+    ],
+    "expected": [
+      "Rodomi tik filtrą atitinkantys įrašai"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 190
+  },
+  {
+    "tc_id": "TC-0241",
+    "sub_id": "T3",
+    "process_id": "GII-3_2",
+    "process_num": "3.2",
+    "process_title": "Prekinių vienetų sąrašas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Sąrašas su negaliojančiais klasifikatoriaus tipais",
+    "preconditions": [
+      "Sąraše yra įrašas su tipu, kurio galiojimo data pasibaigusi"
+    ],
+    "steps": [
+      "Atidaryti sąrašą"
+    ],
+    "expected": [
+      "Įrašas matomas su žyma 'tipas negalioja' arba spalviniu žymėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 190
+  },
+  {
+    "tc_id": "TC-0242",
+    "sub_id": "T1",
+    "process_id": "GII-3_2_1",
+    "process_num": "3.2.1",
+    "process_title": "Pakuočių prekinių vienetų sąrašo pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Pridėti naują gaminį su pilnais duomenimis",
+    "preconditions": [
+      "Aktyvi srauto registracija",
+      "Aktualus tipas užregistruotas GIIS"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'",
+      "'Pridėti'",
+      "Užpildyti laukus",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas pasirodo sąraše su unikaliu ID"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 192
+  },
+  {
+    "tc_id": "TC-0243",
+    "sub_id": "T2",
+    "process_id": "GII-3_2_1",
+    "process_num": "3.2.1",
+    "process_title": "Pakuočių prekinių vienetų sąrašo pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Pakuotės pridėjimas su pirminė/antrinė/tretinė struktūra",
+    "preconditions": [
+      "Aktyvi pakuočių registracija"
+    ],
+    "steps": [
+      "Pridėti prekinį vienetą",
+      "Apibūdinti pakuočių struktūrą"
+    ],
+    "expected": [
+      "Pakuotė įrašoma su visomis sluoksnio dalimis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 192
+  },
+  {
+    "tc_id": "TC-0244",
+    "sub_id": "T3",
+    "process_id": "GII-3_2_1",
+    "process_num": "3.2.1",
+    "process_title": "Pakuočių prekinių vienetų sąrašo pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Bandymas pridėti įrašą be aktyvios srauto registracijos",
+    "preconditions": [
+      "Nėra GIIS registracijos srautui"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "'Pridėti' mygtukas neaktyvus arba grąžinama klaida"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 192
+  },
+  {
+    "tc_id": "TC-0245",
+    "sub_id": "T4",
+    "process_id": "GII-3_2_1",
+    "process_num": "3.2.1",
+    "process_title": "Pakuočių prekinių vienetų sąrašo pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Neigiamas svoris / kiekis",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pridėti įrašą su svoriu = -1"
+    ],
+    "expected": [
+      "Validacija atmeta su pranešimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 192
+  },
+  {
+    "tc_id": "TC-0246",
+    "sub_id": "T5",
+    "process_id": "GII-3_2_1",
+    "process_num": "3.2.1",
+    "process_title": "Pakuočių prekinių vienetų sąrašo pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Sudėties procentai sumuoja ne į 100%",
+    "preconditions": [
+      "Pakuotės įrašas su sudėtimi"
+    ],
+    "steps": [
+      "Įrašyti sluoksnių procentus, sumuojančius į 99% arba 101%"
+    ],
+    "expected": [
+      "Sistema atmeta arba įspėja apie neatitikimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 192
+  },
+  {
+    "tc_id": "TC-0247",
+    "sub_id": "T6",
+    "process_id": "GII-3_2_1",
+    "process_num": "3.2.1",
+    "process_title": "Pakuočių prekinių vienetų sąrašo pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Integration",
+    "title": "XLSX importas pagal šabloną",
+    "preconditions": [
+      "Tinkamas XLSX šablonas"
+    ],
+    "steps": [
+      "Importuoti failą"
+    ],
+    "expected": [
+      "Įrašai sukurti; klaidos surašytos klaidos ataskaitoje"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 192
+  },
+  {
+    "tc_id": "TC-0248",
+    "sub_id": "T1",
+    "process_id": "GII-3_2_2",
+    "process_num": "3.2.2",
+    "process_title": "Prekinio vieneto pakuotės sąrašo peržiūra",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Atidaryti tuščią sąrašą po pirmos registracijos",
+    "preconditions": [
+      "Naujai užregistruotas srautas"
+    ],
+    "steps": [
+      "Atidaryti 'Sąrašas'"
+    ],
+    "expected": [
+      "Sąrašas tuščias; rodomas pranešimas 'įrašų nėra'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 202
+  },
+  {
+    "tc_id": "TC-0249",
+    "sub_id": "T2",
+    "process_id": "GII-3_2_2",
+    "process_num": "3.2.2",
+    "process_title": "Prekinio vieneto pakuotės sąrašo peržiūra",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Filtravimas pagal tipą ir datą",
+    "preconditions": [
+      "Sąraše ≥ 10 įrašų skirtingais tipais"
+    ],
+    "steps": [
+      "Pritaikyti filtrą 'tipas = Padangos', 'data nuo'"
+    ],
+    "expected": [
+      "Rodomi tik filtrą atitinkantys įrašai"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 202
+  },
+  {
+    "tc_id": "TC-0250",
+    "sub_id": "T3",
+    "process_id": "GII-3_2_2",
+    "process_num": "3.2.2",
+    "process_title": "Prekinio vieneto pakuotės sąrašo peržiūra",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Sąrašas su negaliojančiais klasifikatoriaus tipais",
+    "preconditions": [
+      "Sąraše yra įrašas su tipu, kurio galiojimo data pasibaigusi"
+    ],
+    "steps": [
+      "Atidaryti sąrašą"
+    ],
+    "expected": [
+      "Įrašas matomas su žyma 'tipas negalioja' arba spalviniu žymėjimu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 202
+  },
+  {
+    "tc_id": "TC-0251",
+    "sub_id": "T1",
+    "process_id": "GII-3_2_3",
+    "process_num": "3.2.3",
+    "process_title": "Prekinių vienetų sąrašo koregavimas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Atnaujinti gaminio svorį",
+    "preconditions": [
+      "Įrašas egzistuoja, nenaudojamas žurnale paskutinę savaitę"
+    ],
+    "steps": [
+      "Atidaryti įrašą",
+      "Pakeisti svorį",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Sukuriama nauja įrašo versija; istorija išlieka"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 203
+  },
+  {
+    "tc_id": "TC-0252",
+    "sub_id": "T2",
+    "process_id": "GII-3_2_3",
+    "process_num": "3.2.3",
+    "process_title": "Prekinių vienetų sąrašo koregavimas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Atnaujinimas, kai įrašas naudojamas žurnale",
+    "preconditions": [
+      "Įrašas naudojamas žurnale po paskutinio koregavimo"
+    ],
+    "steps": [
+      "Bandyti atnaujinti su data, ankstesne už paskutinį žurnalo įrašą"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja žurnalo įrašų atnaujinimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 203
+  },
+  {
+    "tc_id": "TC-0253",
+    "sub_id": "T3",
+    "process_id": "GII-3_2_3",
+    "process_num": "3.2.3",
+    "process_title": "Prekinių vienetų sąrašo koregavimas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Pakuotės informacijos atnaujinimas (3.2.5 — speciali operacija)",
+    "preconditions": [
+      "Pakuotės prekinis vienetas"
+    ],
+    "steps": [
+      "Atlikti 'Informacijos atnaujinimą' (ne 'Koregavimą')"
+    ],
+    "expected": [
+      "Įrašoma nauja pakuotės informacija nuo nurodytos datos, nepažeidžiant istorijos"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 203
+  },
+  {
+    "tc_id": "TC-0254",
+    "sub_id": "T1",
+    "process_id": "GII-3_2_4",
+    "process_num": "3.2.4",
+    "process_title": "Prekinių vienetų pakuotės informacijos koregavimas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Atnaujinti gaminio svorį",
+    "preconditions": [
+      "Įrašas egzistuoja, nenaudojamas žurnale paskutinę savaitę"
+    ],
+    "steps": [
+      "Atidaryti įrašą",
+      "Pakeisti svorį",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Sukuriama nauja įrašo versija; istorija išlieka"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 205
+  },
+  {
+    "tc_id": "TC-0255",
+    "sub_id": "T2",
+    "process_id": "GII-3_2_4",
+    "process_num": "3.2.4",
+    "process_title": "Prekinių vienetų pakuotės informacijos koregavimas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Atnaujinimas, kai įrašas naudojamas žurnale",
+    "preconditions": [
+      "Įrašas naudojamas žurnale po paskutinio koregavimo"
+    ],
+    "steps": [
+      "Bandyti atnaujinti su data, ankstesne už paskutinį žurnalo įrašą"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja žurnalo įrašų atnaujinimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 205
+  },
+  {
+    "tc_id": "TC-0256",
+    "sub_id": "T3",
+    "process_id": "GII-3_2_4",
+    "process_num": "3.2.4",
+    "process_title": "Prekinių vienetų pakuotės informacijos koregavimas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Pakuotės informacijos atnaujinimas (3.2.5 — speciali operacija)",
+    "preconditions": [
+      "Pakuotės prekinis vienetas"
+    ],
+    "steps": [
+      "Atlikti 'Informacijos atnaujinimą' (ne 'Koregavimą')"
+    ],
+    "expected": [
+      "Įrašoma nauja pakuotės informacija nuo nurodytos datos, nepažeidžiant istorijos"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 205
+  },
+  {
+    "tc_id": "TC-0257",
+    "sub_id": "T1",
+    "process_id": "GII-3_2_5",
+    "process_num": "3.2.5",
+    "process_title": "Prekinio vieneto pakuotės informacijos atnaujinimas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Atnaujinti gaminio svorį",
+    "preconditions": [
+      "Įrašas egzistuoja, nenaudojamas žurnale paskutinę savaitę"
+    ],
+    "steps": [
+      "Atidaryti įrašą",
+      "Pakeisti svorį",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Sukuriama nauja įrašo versija; istorija išlieka"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 206
+  },
+  {
+    "tc_id": "TC-0258",
+    "sub_id": "T2",
+    "process_id": "GII-3_2_5",
+    "process_num": "3.2.5",
+    "process_title": "Prekinio vieneto pakuotės informacijos atnaujinimas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Atnaujinimas, kai įrašas naudojamas žurnale",
+    "preconditions": [
+      "Įrašas naudojamas žurnale po paskutinio koregavimo"
+    ],
+    "steps": [
+      "Bandyti atnaujinti su data, ankstesne už paskutinį žurnalo įrašą"
+    ],
+    "expected": [
+      "Sistema atmeta arba reikalauja žurnalo įrašų atnaujinimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 206
+  },
+  {
+    "tc_id": "TC-0259",
+    "sub_id": "T3",
+    "process_id": "GII-3_2_5",
+    "process_num": "3.2.5",
+    "process_title": "Prekinio vieneto pakuotės informacijos atnaujinimas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Pakuotės informacijos atnaujinimas (3.2.5 — speciali operacija)",
+    "preconditions": [
+      "Pakuotės prekinis vienetas"
+    ],
+    "steps": [
+      "Atlikti 'Informacijos atnaujinimą' (ne 'Koregavimą')"
+    ],
+    "expected": [
+      "Įrašoma nauja pakuotės informacija nuo nurodytos datos, nepažeidžiant istorijos"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 206
+  },
+  {
+    "tc_id": "TC-0260",
+    "sub_id": "T1",
+    "process_id": "GII-3_3_1",
+    "process_num": "3.3.1",
+    "process_title": "Naujas žurnalas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Sukurti naują I ketv. žurnalą",
+    "preconditions": [
+      "Aktyvi srauto registracija",
+      "≥ 1 įrašas sąraše"
+    ],
+    "steps": [
+      "'Apskaitos žurnalai' → 'Naujas'",
+      "Pasirinkti ketvirtį Q1, metus",
+      "Sukurti"
+    ],
+    "expected": [
+      "Žurnalas matomas sąraše, paruoštas pildyti"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 208
+  },
+  {
+    "tc_id": "TC-0261",
+    "sub_id": "T2",
+    "process_id": "GII-3_3_1",
+    "process_num": "3.3.1",
+    "process_title": "Naujas žurnalas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Sukurti antrąjį žurnalą tam pačiam ketvirčiui",
+    "preconditions": [
+      "Egzistuoja Q1 žurnalas"
+    ],
+    "steps": [
+      "Bandyti sukurti dar vieną Q1 žurnalą tam pačiam srautui"
+    ],
+    "expected": [
+      "Sistema atmeta — vienas žurnalas vienam ketvirčiui"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 208
+  },
+  {
+    "tc_id": "TC-0262",
+    "sub_id": "T3",
+    "process_id": "GII-3_3_1",
+    "process_num": "3.3.1",
+    "process_title": "Naujas žurnalas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Ateities ketvirtis",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pasirinkti Q4 ateinančiais metais"
+    ],
+    "expected": [
+      "Sistema atmeta; ketvirtis turi būti einamasis ar praėjęs"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 208
+  },
+  {
+    "tc_id": "TC-0263",
+    "sub_id": "T1",
+    "process_id": "GII-3_3_2",
+    "process_num": "3.3.2",
+    "process_title": "Žurnalo pildymas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Įrašyti tiekimo rinkai įvykį",
+    "preconditions": [
+      "Egzistuoja einamojo ketvirčio žurnalas"
+    ],
+    "steps": [
+      "'Pridėti įrašą'",
+      "Pasirinkti gaminį",
+      "Tipas = 'Tiekimas LR vidaus rinkai'",
+      "Data, kiekis",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas patenka į žurnalą; suvestinė automatiškai atnaujinama"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 210
+  },
+  {
+    "tc_id": "TC-0264",
+    "sub_id": "T2",
+    "process_id": "GII-3_3_2",
+    "process_num": "3.3.2",
+    "process_title": "Žurnalo pildymas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Eksporto įrašas su pagrindžiančiais dokumentais",
+    "preconditions": [
+      "Eksporto sutartis su trečiuoju asmeniu užregistruota"
+    ],
+    "steps": [
+      "Pridėti įrašą",
+      "Tipas = 'Eksportas'",
+      "Pridėti dokumentus"
+    ],
+    "expected": [
+      "Įrašas sukurtas su prikabintais dokumentais"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 210
+  },
+  {
+    "tc_id": "TC-0265",
+    "sub_id": "T3",
+    "process_id": "GII-3_3_2",
+    "process_num": "3.3.2",
+    "process_title": "Žurnalo pildymas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Eksporto įrašas be dokumentų",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pridėti eksporto įrašą be dokumentų"
+    ],
+    "expected": [
+      "Sistema reikalauja dokumentų; įrašas neišsaugomas"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 210
+  },
+  {
+    "tc_id": "TC-0266",
+    "sub_id": "T4",
+    "process_id": "GII-3_3_2",
+    "process_num": "3.3.2",
+    "process_title": "Žurnalo pildymas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Kiekis = 0 arba neigiamas (ne grąžinimui)",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Įrašyti kiekis = 0"
+    ],
+    "expected": [
+      "Validacija atmeta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 210
+  },
+  {
+    "tc_id": "TC-0267",
+    "sub_id": "T5",
+    "process_id": "GII-3_3_2",
+    "process_num": "3.3.2",
+    "process_title": "Žurnalo pildymas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Operacijos data ne to ketvirčio",
+    "preconditions": [
+      "Q1 žurnalas atidarytas"
+    ],
+    "steps": [
+      "Įrašyti operacijos datą iš Q2"
+    ],
+    "expected": [
+      "Sistema atmeta arba siūlo perkelti į teisingą žurnalą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 210
+  },
+  {
+    "tc_id": "TC-0268",
+    "sub_id": "T6",
+    "process_id": "GII-3_3_2",
+    "process_num": "3.3.2",
+    "process_title": "Žurnalo pildymas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Grąžinimo įrašas, viršijantis tiekimo kiekį",
+    "preconditions": [
+      "Tiekimas: 100 kg; grąžinimas: 120 kg"
+    ],
+    "steps": [
+      "Pridėti grąžinimo įrašą 120 kg"
+    ],
+    "expected": [
+      "Sistema įspėja apie galimą duomenų klaidą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 210
+  },
+  {
+    "tc_id": "TC-0269",
+    "sub_id": "T7",
+    "process_id": "GII-3_3_2",
+    "process_num": "3.3.2",
+    "process_title": "Žurnalo pildymas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Integration",
+    "title": "Suminių pakuočių apskaitos pildymas (3.3.5)",
+    "preconditions": [
+      "Pakuočių žurnalas, suminis būdas"
+    ],
+    "steps": [
+      "Pildyti suminius duomenis pagal medžiagas"
+    ],
+    "expected": [
+      "Suminiai duomenys įrašomi atskirai nuo prekinių vienetų"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 210
+  },
+  {
+    "tc_id": "TC-0270",
+    "sub_id": "T1",
+    "process_id": "GII-3_3_3",
+    "process_num": "3.3.3",
+    "process_title": "Žurnalo įrašų redagavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Redaguoti įrašą iki suvestinės",
+    "preconditions": [
+      "Įrašas žurnale; suvestinė nesuformuota"
+    ],
+    "steps": [
+      "Atidaryti",
+      "Pakeisti",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas atnaujintas"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 214
+  },
+  {
+    "tc_id": "TC-0271",
+    "sub_id": "T2",
+    "process_id": "GII-3_3_3",
+    "process_num": "3.3.3",
+    "process_title": "Žurnalo įrašų redagavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Redagavimas, pažeidžiantis validaciją",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pakeisti kiekį į neigiamą"
+    ],
+    "expected": [
+      "Validacija atmeta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 214
+  },
+  {
+    "tc_id": "TC-0272",
+    "sub_id": "T1",
+    "process_id": "GII-3_3_4",
+    "process_num": "3.3.4",
+    "process_title": "Žurnalo (suvestinė suformuota) redagavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Redagavimas po suvestinės — sistema perspėja",
+    "preconditions": [
+      "Patvirtinta suvestinė"
+    ],
+    "steps": [
+      "Atidaryti žurnalą",
+      "Pakeisti įrašą"
+    ],
+    "expected": [
+      "Sistema rodo perspėjimą",
+      "Po patvirtinimo suvestinė anuliuojama / perskaičiuojama"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 215
+  },
+  {
+    "tc_id": "TC-0273",
+    "sub_id": "T2",
+    "process_id": "GII-3_3_4",
+    "process_num": "3.3.4",
+    "process_title": "Žurnalo (suvestinė suformuota) redagavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Suvestinė įtraukta į pateiktą metinę ataskaitą",
+    "preconditions": [
+      "Metinė ataskaita 'Pateikta'"
+    ],
+    "steps": [
+      "Bandyti redaguoti žurnalą"
+    ],
+    "expected": [
+      "Sistema reikalauja, kad pirmiausia būtų inicijuotas metinės ataskaitos tikslinimas"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 215
+  },
+  {
+    "tc_id": "TC-0274",
+    "sub_id": "T3",
+    "process_id": "GII-3_3_4",
+    "process_num": "3.3.4",
+    "process_title": "Žurnalo (suvestinė suformuota) redagavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Integration",
+    "title": "Audito pėdsakas",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Atlikti redagavimą"
+    ],
+    "expected": [
+      "Sistema fiksuoja įrašą su data, vartotoju, prieš/po reikšmėmis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 215
+  },
+  {
+    "tc_id": "TC-0275",
+    "sub_id": "T1",
+    "process_id": "GII-3_3_5",
+    "process_num": "3.3.5",
+    "process_title": "Suminių pakuočių apskaitos pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Įrašyti tiekimo rinkai įvykį",
+    "preconditions": [
+      "Egzistuoja einamojo ketvirčio žurnalas"
+    ],
+    "steps": [
+      "'Pridėti įrašą'",
+      "Pasirinkti gaminį",
+      "Tipas = 'Tiekimas LR vidaus rinkai'",
+      "Data, kiekis",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas patenka į žurnalą; suvestinė automatiškai atnaujinama"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 217
+  },
+  {
+    "tc_id": "TC-0276",
+    "sub_id": "T2",
+    "process_id": "GII-3_3_5",
+    "process_num": "3.3.5",
+    "process_title": "Suminių pakuočių apskaitos pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Eksporto įrašas su pagrindžiančiais dokumentais",
+    "preconditions": [
+      "Eksporto sutartis su trečiuoju asmeniu užregistruota"
+    ],
+    "steps": [
+      "Pridėti įrašą",
+      "Tipas = 'Eksportas'",
+      "Pridėti dokumentus"
+    ],
+    "expected": [
+      "Įrašas sukurtas su prikabintais dokumentais"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 217
+  },
+  {
+    "tc_id": "TC-0277",
+    "sub_id": "T3",
+    "process_id": "GII-3_3_5",
+    "process_num": "3.3.5",
+    "process_title": "Suminių pakuočių apskaitos pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Eksporto įrašas be dokumentų",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pridėti eksporto įrašą be dokumentų"
+    ],
+    "expected": [
+      "Sistema reikalauja dokumentų; įrašas neišsaugomas"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 217
+  },
+  {
+    "tc_id": "TC-0278",
+    "sub_id": "T4",
+    "process_id": "GII-3_3_5",
+    "process_num": "3.3.5",
+    "process_title": "Suminių pakuočių apskaitos pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Kiekis = 0 arba neigiamas (ne grąžinimui)",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Įrašyti kiekis = 0"
+    ],
+    "expected": [
+      "Validacija atmeta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 217
+  },
+  {
+    "tc_id": "TC-0279",
+    "sub_id": "T5",
+    "process_id": "GII-3_3_5",
+    "process_num": "3.3.5",
+    "process_title": "Suminių pakuočių apskaitos pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Operacijos data ne to ketvirčio",
+    "preconditions": [
+      "Q1 žurnalas atidarytas"
+    ],
+    "steps": [
+      "Įrašyti operacijos datą iš Q2"
+    ],
+    "expected": [
+      "Sistema atmeta arba siūlo perkelti į teisingą žurnalą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 217
+  },
+  {
+    "tc_id": "TC-0280",
+    "sub_id": "T6",
+    "process_id": "GII-3_3_5",
+    "process_num": "3.3.5",
+    "process_title": "Suminių pakuočių apskaitos pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Grąžinimo įrašas, viršijantis tiekimo kiekį",
+    "preconditions": [
+      "Tiekimas: 100 kg; grąžinimas: 120 kg"
+    ],
+    "steps": [
+      "Pridėti grąžinimo įrašą 120 kg"
+    ],
+    "expected": [
+      "Sistema įspėja apie galimą duomenų klaidą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 217
+  },
+  {
+    "tc_id": "TC-0281",
+    "sub_id": "T7",
+    "process_id": "GII-3_3_5",
+    "process_num": "3.3.5",
+    "process_title": "Suminių pakuočių apskaitos pildymas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Integration",
+    "title": "Suminių pakuočių apskaitos pildymas (3.3.5)",
+    "preconditions": [
+      "Pakuočių žurnalas, suminis būdas"
+    ],
+    "steps": [
+      "Pildyti suminius duomenis pagal medžiagas"
+    ],
+    "expected": [
+      "Suminiai duomenys įrašomi atskirai nuo prekinių vienetų"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 217
+  },
+  {
+    "tc_id": "TC-0282",
+    "sub_id": "T1",
+    "process_id": "GII-3_3_6",
+    "process_num": "3.3.6",
+    "process_title": "Suminės apskaitos įrašų redagavimas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Redaguoti įrašą iki suvestinės",
+    "preconditions": [
+      "Įrašas žurnale; suvestinė nesuformuota"
+    ],
+    "steps": [
+      "Atidaryti",
+      "Pakeisti",
+      "Išsaugoti"
+    ],
+    "expected": [
+      "Įrašas atnaujintas"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 218
+  },
+  {
+    "tc_id": "TC-0283",
+    "sub_id": "T2",
+    "process_id": "GII-3_3_6",
+    "process_num": "3.3.6",
+    "process_title": "Suminės apskaitos įrašų redagavimas",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Redagavimas, pažeidžiantis validaciją",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Pakeisti kiekį į neigiamą"
+    ],
+    "expected": [
+      "Validacija atmeta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 218
+  },
+  {
+    "tc_id": "TC-0284",
+    "sub_id": "T1",
+    "process_id": "GII-3_4_1",
+    "process_num": "3.4.1",
+    "process_title": "Suvestinės formavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Suformuoti suvestinę pasibaigus ketvirčiui",
+    "preconditions": [
+      "Q1 žurnalas užpildytas"
+    ],
+    "steps": [
+      "'Suvestinės' → 'Formuoti' Q1"
+    ],
+    "expected": [
+      "Suvestinė būsenoje 'Suformuota'; el. paštu siunčiamas pranešimas"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 219
+  },
+  {
+    "tc_id": "TC-0285",
+    "sub_id": "T2",
+    "process_id": "GII-3_4_1",
+    "process_num": "3.4.1",
+    "process_title": "Suvestinės formavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Tuščio žurnalo suvestinė",
+    "preconditions": [
+      "Q1 žurnalas tuščias"
+    ],
+    "steps": [
+      "Formuoti suvestinę"
+    ],
+    "expected": [
+      "Suvestinė su 0 reikšmėmis; vis tiek leidžiama tvirtinti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 219
+  },
+  {
+    "tc_id": "TC-0286",
+    "sub_id": "T3",
+    "process_id": "GII-3_4_1",
+    "process_num": "3.4.1",
+    "process_title": "Suvestinės formavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Ateities ketvirčio suvestinė",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Bandyti formuoti Q3 dar einant Q2"
+    ],
+    "expected": [
+      "Sistema atmeta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 219
+  },
+  {
+    "tc_id": "TC-0287",
+    "sub_id": "T4",
+    "process_id": "GII-3_4_1",
+    "process_num": "3.4.1",
+    "process_title": "Suvestinės formavimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Žurnalas su negaliojančiais tipais",
+    "preconditions": [
+      "Sąraše ≥ 1 tipas su pasibaigusiu galiojimu"
+    ],
+    "steps": [
+      "Formuoti suvestinę"
+    ],
+    "expected": [
+      "Suvestinė formuojama, bet rodomas perspėjimas su sąrašu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 219
+  },
+  {
+    "tc_id": "TC-0288",
+    "sub_id": "T1",
+    "process_id": "GII-3_4_2",
+    "process_num": "3.4.2",
+    "process_title": "Suvestinės tvirtinimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Patvirtinti suvestinę laiku",
+    "preconditions": [
+      "Suvestinė 'Suformuota'; terminas dar nepasibaigęs"
+    ],
+    "steps": [
+      "'Tvirtinti'",
+      "Patvirtinti dialoge"
+    ],
+    "expected": [
+      "Būsena 'Patvirtinta'; siunčiama notifikacija"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 226
+  },
+  {
+    "tc_id": "TC-0289",
+    "sub_id": "T2",
+    "process_id": "GII-3_4_2",
+    "process_num": "3.4.2",
+    "process_title": "Suvestinės tvirtinimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Tvirtinimas trūkstant dokumentų",
+    "preconditions": [
+      "Suvestinė reikalauja prikabintų dokumentų, jų nėra"
+    ],
+    "steps": [
+      "Bandyti tvirtinti"
+    ],
+    "expected": [
+      "Sistema atmeta nurodydama trūkumus"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 226
+  },
+  {
+    "tc_id": "TC-0290",
+    "sub_id": "T3",
+    "process_id": "GII-3_4_2",
+    "process_num": "3.4.2",
+    "process_title": "Suvestinės tvirtinimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Integration",
+    "title": "Žurnalo režimo pasikeitimas po tvirtinimo",
+    "preconditions": [
+      "—"
+    ],
+    "steps": [
+      "Patvirtinti suvestinę",
+      "Atidaryti žurnalą"
+    ],
+    "expected": [
+      "Žurnalas yra 'po-suvestinės' režime"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 226
+  },
+  {
+    "tc_id": "TC-0291",
+    "sub_id": "T1",
+    "process_id": "GII-3_4_3",
+    "process_num": "3.4.3",
+    "process_title": "Vėlavimas patvirtinti suvestinę (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Patvirtinti po termino",
+    "preconditions": [
+      "Terminas pasibaigęs"
+    ],
+    "steps": [
+      "Atidaryti",
+      "Tvirtinti"
+    ],
+    "expected": [
+      "Suvestinė patvirtinta su žyma 'pavėluota'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 227
+  },
+  {
+    "tc_id": "TC-0292",
+    "sub_id": "T2",
+    "process_id": "GII-3_4_3",
+    "process_num": "3.4.3",
+    "process_title": "Vėlavimas patvirtinti suvestinę (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Integration",
+    "title": "Priminimo el. laiškas",
+    "preconditions": [
+      "Likę 3 d. iki termino"
+    ],
+    "steps": [
+      "Sulaukti automatinio priminimo"
+    ],
+    "expected": [
+      "Vartotojas gauna laišką su nuoroda į suvestinę"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 227
+  },
+  {
+    "tc_id": "TC-0293",
+    "sub_id": "T3",
+    "process_id": "GII-3_4_3",
+    "process_num": "3.4.3",
+    "process_title": "Vėlavimas patvirtinti suvestinę (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Įmonė išregistruota tarp ketvirčio ir suvestinės",
+    "preconditions": [
+      "GII išsiregistravo Q1 viduryje"
+    ],
+    "steps": [
+      "Atidaryti Q1 suvestinę po išregistravimo"
+    ],
+    "expected": [
+      "Sistema vis tiek leidžia patvirtinti istorinę suvestinę"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 227
+  },
+  {
+    "tc_id": "TC-0294",
+    "sub_id": "T1",
+    "process_id": "GII-3_5_1",
+    "process_num": "3.5.1",
+    "process_title": "Nauja metinė ataskaita (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Sukurti metinę ataskaitą",
+    "preconditions": [
+      "Visi 4 ketv. suvestinės patvirtintos"
+    ],
+    "steps": [
+      "'Metinės ataskaitos' → 'Nauja'",
+      "Pasirinkti metus",
+      "Sukurti"
+    ],
+    "expected": [
+      "Juodraštis sukurtas; duomenys užpildyti iš suvestinių"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 227
+  },
+  {
+    "tc_id": "TC-0295",
+    "sub_id": "T2",
+    "process_id": "GII-3_5_1",
+    "process_num": "3.5.1",
+    "process_title": "Nauja metinė ataskaita (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Trūksta ketvirčio suvestinės",
+    "preconditions": [
+      "Q3 nepatvirtintas"
+    ],
+    "steps": [
+      "Bandyti sukurti metinę ataskaitą"
+    ],
+    "expected": [
+      "Sistema atmeta; nurodo trūkstamus ketvirčius"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 227
+  },
+  {
+    "tc_id": "TC-0296",
+    "sub_id": "T3",
+    "process_id": "GII-3_5_1",
+    "process_num": "3.5.1",
+    "process_title": "Nauja metinė ataskaita (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Tabako filtrų — tik metinė be ketvirčio suvestinių",
+    "preconditions": [
+      "Aktyvi tabako filtrų registracija"
+    ],
+    "steps": [
+      "Sukurti metinę ataskaitą"
+    ],
+    "expected": [
+      "Sistema leidžia (tabako filtrai turi tik metinį režimą)"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 227
+  },
+  {
+    "tc_id": "TC-0297",
+    "sub_id": "T1",
+    "process_id": "GII-3_5_2",
+    "process_num": "3.5.2",
+    "process_title": "Metinės ataskaitos teikimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Pateikti juodraštį",
+    "preconditions": [
+      "Ataskaita 'Juodraštis'",
+      "Privalomi laukai pilni"
+    ],
+    "steps": [
+      "'Teikti'"
+    ],
+    "expected": [
+      "Būsena 'Pateikta'"
+    ],
+    "priority": "Aukštas",
+    "vadovas_page": 232
+  },
+  {
+    "tc_id": "TC-0298",
+    "sub_id": "T2",
+    "process_id": "GII-3_5_2",
+    "process_num": "3.5.2",
+    "process_title": "Metinės ataskaitos teikimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Negative",
+    "title": "Pateikimas su nepilnais duomenimis",
+    "preconditions": [
+      "Trūksta privalomo lauko"
+    ],
+    "steps": [
+      "'Teikti'"
+    ],
+    "expected": [
+      "Sistema atmeta su trūkumų sąrašu"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 232
+  },
+  {
+    "tc_id": "TC-0299",
+    "sub_id": "T3",
+    "process_id": "GII-3_5_2",
+    "process_num": "3.5.2",
+    "process_title": "Metinės ataskaitos teikimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Edge",
+    "title": "Teikimas po termino",
+    "preconditions": [
+      "Įstatyminis terminas pasibaigęs"
+    ],
+    "steps": [
+      "Teikti"
+    ],
+    "expected": [
+      "Sistema priima, bet pažymi vėlavimą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 232
+  },
+  {
+    "tc_id": "TC-0300",
+    "sub_id": "T1",
+    "process_id": "GII-3_5_3",
+    "process_num": "3.5.3",
+    "process_title": "Nepriimta metinė ataskaita (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "AAA grąžina su pastabomis",
+    "preconditions": [
+      "Ataskaita 'Pateikta'"
+    ],
+    "steps": [
+      "AAA pažymi 'Nepriimta' su komentaru"
+    ],
+    "expected": [
+      "GII gauna notifikaciją; ataskaita grįžta į 'Tikslinimui'"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 233
+  },
+  {
+    "tc_id": "TC-0301",
+    "sub_id": "T2",
+    "process_id": "GII-3_5_3",
+    "process_num": "3.5.3",
+    "process_title": "Nepriimta metinė ataskaita (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Integration",
+    "title": "Daugkartinis grąžinimas",
+    "preconditions": [
+      "Ataskaita grąžinta 2 kartus"
+    ],
+    "steps": [
+      "Atlikti tikslinimus ir vėl pateikti"
+    ],
+    "expected": [
+      "Visa istorija matoma; kiekviena iteracija turi įrašą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 233
+  },
+  {
+    "tc_id": "TC-0302",
+    "sub_id": "T1",
+    "process_id": "GII-3_5_4",
+    "process_num": "3.5.4",
+    "process_title": "Metinės ataskaitos tikslinimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Positive",
+    "title": "Tikslinti priimtą ataskaitą",
+    "preconditions": [
+      "Ataskaita 'Priimta'"
+    ],
+    "steps": [
+      "'Tikslinti'",
+      "Atlikti pakeitimus",
+      "Pateikti"
+    ],
+    "expected": [
+      "Sukurta nauja versija; istorija išlieka"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 234
+  },
+  {
+    "tc_id": "TC-0303",
+    "sub_id": "T2",
+    "process_id": "GII-3_5_4",
+    "process_num": "3.5.4",
+    "process_title": "Metinės ataskaitos tikslinimas (pakuotės)",
+    "srautas": "PA",
+    "srautas_name": "Pakuotės",
+    "type": "Integration",
+    "title": "Tikslinimas dėl licencijuotos organizacijos duomenų atnaujinimo",
+    "preconditions": [
+      "Organizacija pakeitė savo srauto duomenis"
+    ],
+    "steps": [
+      "Inicijuoti tikslinimą"
+    ],
+    "expected": [
+      "Sistema susinchronizuoja organizacijos pateiktus duomenis"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 234
+  },
+  {
+    "tc_id": "TC-0304",
+    "sub_id": "T1",
+    "process_id": "GII-4_1",
+    "process_num": "4.1",
+    "process_title": "Atliekų sutvarkymą įrodantys dokumentai",
+    "srautas": "CROSS",
+    "srautas_name": "CROSS",
+    "type": "Positive",
+    "title": "Peržiūrėti įrodančius dokumentus",
+    "preconditions": [
+      "AAA turi dokumentų iš tvarkytojų"
+    ],
+    "steps": [
+      "Atidaryti 'Įrodantys dokumentai'"
+    ],
+    "expected": [
+      "Rodomas dokumentų sąrašas su filtrais"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 234
+  },
+  {
+    "tc_id": "TC-0305",
+    "sub_id": "T2",
+    "process_id": "GII-4_1",
+    "process_num": "4.1",
+    "process_title": "Atliekų sutvarkymą įrodantys dokumentai",
+    "srautas": "CROSS",
+    "srautas_name": "CROSS",
+    "type": "Edge",
+    "title": "Nesutapimas tarp dokumento ir žurnalo",
+    "preconditions": [
+      "Tvarkytojas nurodė 100 kg, žurnalas — 90 kg"
+    ],
+    "steps": [
+      "Atidaryti dokumentą"
+    ],
+    "expected": [
+      "Sistema rodo žymą; GII gali inicijuoti ginčą"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 234
+  },
+  {
+    "tc_id": "TC-0306",
+    "sub_id": "T1",
+    "process_id": "GII-4_2",
+    "process_num": "4.2",
+    "process_title": "Atliekų tvarkymo sutartys",
+    "srautas": "CROSS",
+    "srautas_name": "CROSS",
+    "type": "Positive",
+    "title": "Užregistruoti naują sutartį",
+    "preconditions": [
+      "Tvarkytojas ATVR'e"
+    ],
+    "steps": [
+      "'Sutartys' → 'Nauja'",
+      "Pasirinkti partnerį",
+      "Datos",
+      "Pateikti tvirtinti"
+    ],
+    "expected": [
+      "Sutartis siunčiama tvirtinti partneriui"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 237
+  },
+  {
+    "tc_id": "TC-0307",
+    "sub_id": "T2",
+    "process_id": "GII-4_2",
+    "process_num": "4.2",
+    "process_title": "Atliekų tvarkymo sutartys",
+    "srautas": "CROSS",
+    "srautas_name": "CROSS",
+    "type": "Negative",
+    "title": "Persidengiančios sutartys",
+    "preconditions": [
+      "Egzistuoja aktyvi sutartis tam pačiam srautui"
+    ],
+    "steps": [
+      "Pridėti antrą sutartį, dengiančią pirmosios laikotarpį"
+    ],
+    "expected": [
+      "Sistema atmeta"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 237
+  },
+  {
+    "tc_id": "TC-0308",
+    "sub_id": "T1",
+    "process_id": "GII-5",
+    "process_num": "5",
+    "process_title": "Išsiregistravimas iš GII sąvado",
+    "srautas": "CROSS",
+    "srautas_name": "CROSS",
+    "type": "Positive",
+    "title": "Išsiregistruoti po veiklos nutraukimo",
+    "preconditions": [
+      "Visi ketvirčiai patvirtinti, metinė ataskaita pateikta"
+    ],
+    "steps": [
+      "'Išsiregistruoti'",
+      "Data, priežastis",
+      "Pateikti"
+    ],
+    "expected": [
+      "GIIS registracija pažymėta užbaigta po AAA priėmimo"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 238
+  },
+  {
+    "tc_id": "TC-0309",
+    "sub_id": "T2",
+    "process_id": "GII-5",
+    "process_num": "5",
+    "process_title": "Išsiregistravimas iš GII sąvado",
+    "srautas": "CROSS",
+    "srautas_name": "CROSS",
+    "type": "Negative",
+    "title": "Išsiregistravimas su nepateikta ataskaita",
+    "preconditions": [
+      "Trūksta paskutinės metinės ataskaitos"
+    ],
+    "steps": [
+      "Bandyti išsiregistruoti"
+    ],
+    "expected": [
+      "Sistema blokuoja; nurodo, ką reikia užbaigti"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 238
+  },
+  {
+    "tc_id": "TC-0310",
+    "sub_id": "T3",
+    "process_id": "GII-5",
+    "process_num": "5",
+    "process_title": "Išsiregistravimas iš GII sąvado",
+    "srautas": "CROSS",
+    "srautas_name": "CROSS",
+    "type": "Edge",
+    "title": "Reorganizacija — teisių perdavimas",
+    "preconditions": [
+      "Įmonė reorganizuojama jungimo būdu"
+    ],
+    "steps": [
+      "Pateikti specialų prašymą"
+    ],
+    "expected": [
+      "Procedūra reglamentuojama atskiroje tvarkoje"
+    ],
+    "priority": "Vidutinis",
+    "vadovas_page": 238
+  }
+]

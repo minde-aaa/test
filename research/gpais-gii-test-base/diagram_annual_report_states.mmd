@@ -1,0 +1,10 @@
+stateDiagram-v2
+    [*] --> Juodrastis
+    Juodrastis --> Pateikta : Teikti
+    Pateikta --> Nepriimta : AAA grąžina
+    Nepriimta --> Tikslinimui
+    Tikslinimui --> Pateikta : Pakartotinis teikimas
+    Pateikta --> Priimta : AAA priima
+    Priimta --> Tikslinama : Tikslinti
+    Tikslinama --> Pateikta : Pateikti tikslinimą
+    Priimta --> [*]
